@@ -1,0 +1,121 @@
+% !TEX program = xelatex
+% Do Harmony Yourself：和声与编配——从功能和声到小型合奏改编（学生教材）
+% 编译方式：xelatex 编译两遍（Overleaf 请把编译器设为 XeLaTeX）
+\documentclass[11pt,a4paper,openany]{ctexbook}
+
+\usepackage[top=2.6cm,bottom=2.6cm,inner=2.8cm,outer=2.4cm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{booktabs,array,tabularx,longtable,multirow}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Do Harmony Yourself：和声与编配}}
+
+\linespread{1.35}
+\setlength{\parskip}{0.3em}
+\setlist{itemsep=0.2em,topsep=0.4em,leftmargin=2em}
+\renewcommand{\arraystretch}{1.25}
+
+% ---------- 颜色 ----------
+\definecolor{main}{HTML}{1F4E79}
+\definecolor{goal}{HTML}{E8F0F8}
+\definecolor{ask}{HTML}{FFF4E0}
+\definecolor{askline}{HTML}{D98E04}
+\definecolor{try}{HTML}{EAF5EA}
+\definecolor{tryline}{HTML}{3C8D40}
+\definecolor{arr}{HTML}{F3ECF8}
+\definecolor{arrline}{HTML}{7B4AA0}
+\definecolor{warn}{HTML}{FDECEC}
+\definecolor{warnline}{HTML}{C0392B}
+\definecolor{sum}{HTML}{F2F2F2}
+
+% ---------- 标题样式 ----------
+\ctexset{
+  chapter = {
+    format = \centering\color{main}\heiti\LARGE\bfseries,
+    name = {第,章},
+    number = \arabic{chapter},
+    beforeskip = 10pt, afterskip = 24pt
+  },
+  section = {format = \color{main}\heiti\Large\bfseries},
+  subsection = {format = \color{main}\heiti\large\bfseries},
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\leftmark}
+\fancyhead[RO]{\small\rightmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% ---------- 栏目盒子 ----------
+\tcbset{enhanced, breakable, boxrule=0.6pt, arc=2pt, left=8pt, right=8pt,
+  top=6pt, bottom=6pt, fonttitle=\heiti\bfseries, before skip=10pt, after skip=10pt}
+
+\newtcolorbox{goals}{colback=goal, colframe=main, title={本章你将学会}}
+\newtcolorbox{question}{colback=ask, colframe=askline, title={从一个问题开始}}
+\newtcolorbox{tryit}[1][]{colback=try, colframe=tryline, title={试一试#1}}
+\newtcolorbox{arrange}[1][]{colback=arr, colframe=arrline, title={编配要点#1}}
+\newtcolorbox{pitfall}{colback=warn, colframe=warnline, title={常见误区}}
+\newtcolorbox{summary}{colback=sum, colframe=black!60, title={本章小结}}
+\newtcolorbox{note}[1][注]{colback=white, colframe=black!40, title={#1}}
+
+% ---------- 乐理记号 ----------
+\newcommand{\sh}{\ensuremath{\sharp}}        % 升号
+\newcommand{\fl}{\ensuremath{\flat}}         % 降号
+\newcommand{\na}{\ensuremath{\natural}}      % 还原号
+\newcommand{\dm}{\ensuremath{^{\circ}}}      % 减三和弦 / 减七
+\newcommand{\hd}{\textsuperscript{\o}}       % 半减七
+\newcommand{\fig}[2]{\ensuremath{^{#1}_{#2}}} % 数字低音，如 V\fig{6}{5}
+\newcommand{\up}[1]{\ensuremath{^{#1}}}      % 上标，如 I\up{6}
+\newcommand{\ra}{\ensuremath{\rightarrow}}
+\newcommand{\term}[2]{\textbf{#1}（#2）}       % 术语首次出现：中文（英文）
+
+% 谱例表格：居中、加题注
+\newenvironment{ex}[1]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\small\textbf{#1}\par\smallskip}{\end{minipage}\par\medskip}
+
+\begin{document}
+
+\frontmatter
+\begin{titlepage}
+  \centering
+  \vspace*{4cm}
+  {\fontsize{34}{44}\selectfont\bfseries\color{main} Do Harmony Yourself\par}
+  \vspace{1cm}
+  {\heiti\LARGE 和声与编配\par}
+  \vspace{0.4cm}
+  {\heiti\Large 从功能和声到小型合奏改编\par}
+  \vspace{2.5cm}
+  {\large 综合性大学音乐选修课 · 学生教材\par}
+  \vfill
+  {\large 2026 年 12 月\par}
+\end{titlepage}
+
+\tableofcontents
+
+\input{ch00}
+
+\mainmatter
+\input{ch01}
+\input{ch02}
+\input{ch03}
+\input{ch04}
+\input{ch05}
+\input{ch06}
+\input{ch07}
+\input{ch08}
+\input{ch09}
+\input{ch10}
+\input{ch11}
+\input{ch12}
+\input{ch13}
+\input{ch14}
+\input{ch15}
+\input{ch16}
+
+\appendix
+\input{app}
+
+\end{document}
