@@ -141,6 +141,11 @@
 \newcommand{\KBh}[6][]{\colsp\lab{#1}{#6}\ha{#2}\nextstaff\zh{#3}\zh{#4}\hu{#5}\en}
 \newcommand{\KBw}[6][]{\NOtes\lab{#1}{#6}\wh{#2}\nextstaff\zw{#3}\zw{#4}\wh{#5}\en}
 \newcommand{\KBq}[6][]{\colsp\lab{#1}{#6}\qa{#2}\nextstaff\zq{#3}\zq{#4}\qu{#5}\en}
+% 右手和弦中有二度时（如 G7 的 F–G–B），二度上方的音写到符干右侧，避免符头重叠：
+%   \KBhS / \KBwS：右手“低、中”两音成二度，中音右移；\KBwT：“中、高”两音成二度，高音右移。
+\newcommand{\KBhS}[6][]{\colsp\lab{#1}{#6}\ha{#2}\nextstaff\zh{#3}\roffset{1}{\zh{#4}}\hu{#5}\en}
+\newcommand{\KBwS}[6][]{\NOtes\lab{#1}{#6}\wh{#2}\nextstaff\zw{#3}\roffset{1.3}{\zw{#4}}\wh{#5}\en}
+\newcommand{\KBwT}[6][]{\NOtes\lab{#1}{#6}\wh{#2}\nextstaff\zw{#3}\zw{#4}\roffset{1.3}{\wh{#5}}\en}
 \newcommand{\finalbar}{\setdoubleBAR}
 % 换行：长谱例分成几行（每行都重新画谱号和调号，不再画拍号）
 \newcommand{\sysbreak}{\endextract\par\medskip\generalmeter{}\startextract}
