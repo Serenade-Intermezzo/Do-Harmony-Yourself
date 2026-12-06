@@ -38,17 +38,34 @@ G 大调 & G & Am & Bm & C & D & Em & F\sh dim \\
 
 两边都有的是 C、Em、G、Am。其中 Am 最好用：它在 C 大调是 vi，在 G 大调是 ii，而 ii 正好是 G 大调的属准备，后面接 D7 就能自然进入 G 大调。
 
-\begin{ex}{例 12.1\quad 从 C 大调转到 G 大调}
+\begin{ex}{表 12.2\quad 从 C 大调转到 G 大调}
 \begin{tabular}{lccccccc}
 \toprule
 和弦 & C & Am & D7 & G & C & D7 & G \\
 C 大调 & I & vi & — & — & — & — & — \\
-G 大调 & — & ii & V7 & I & IV & V7 & I \\
+G 大调 & — & ii & V\up{7} & I & IV & V\up{7} & I \\
 \bottomrule
 \end{tabular}
 \end{ex}
 
-Am 有两个身份，所以在分析时要写出\textbf{双重级数}（vi = ii）。转调之后，再用 IV–V7–I 这样完整的功能进行和终止确认新调，新家才算“住稳了”。
+\begin{score}{谱例 12.1\quad 共同和弦转调：C 大调 \ra{} G 大调}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\SATBh{J}{N}{e}{j}{C:\ I}
+\SATBh[G:\ ii]{H}{a}{e}{j}{vi}\bar
+\SATBh[V\up{7}]{K}{a}{^f}{j}{}
+\SATBh[I]{G}{N}{g}{i}{}\bar
+\SATBh[IV]{J}{N}{e}{j}{}
+\SATBh[V\up{7}]{K}{^M}{d}{j}{}\bar
+\SATBw[I]{G}{N}{d}{i}{}
+\finalbar
+\endextract
+\end{score}
+
+Am 有两个身份，所以在分析时要写出\textbf{双重级数}（vi = ii）。谱例 12.1 中，谱下第一行是 C 大调的级数，第二行是 G 大调的级数，两行在 Am 处“交接”。转调之后，再用 IV–V\up{7}–I 这样完整的功能进行和终止确认新调，新家才算“住稳了”。
+
+请注意 F\sh{} 出现的位置：它第一次出现在 D7 里（女低音 E\ra F\sh\ra G），从这一刻起，耳朵开始意识到“家”变了；第 3 小节的 D7 再次出现 F\sh{}（男高音 F\sh\ra G），第二次确认。\textbf{新调的特征音}——这里是 G 大调的导音 F\sh——出现得越多、越靠近终止，转调就越可信。
 
 \begin{tryit}
 \begin{enumerate}
@@ -63,9 +80,24 @@ Am 有两个身份，所以在分析时要写出\textbf{双重级数}（vi = ii�
 
 直接转调很突然，所以常用两种方法让它更顺：
 \begin{itemize}
-  \item 在新调之前插入新调的 V7，给耳朵一个提示；
+  \item 在新调之前插入新调的 V\up{7}，给耳朵一个提示；
   \item 在转调前留一个空拍或一小节鼓点，作为“过门”。
 \end{itemize}
+
+\begin{score}{谱例 12.2\quad 副歌结尾升高半音：插入新调的 V\up{7}}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBh{F}{f}{h}{j}{C:\ IV}
+\KBh{G}{f}{g}{i}{V\up{7}}\bar
+\KBw{J}{e}{g}{j}{I}\bar
+\NOtes\hsk\lab{D\tfl:\ V\up{7}}{}\wh{_H}\nextstaff\hsk\fl{g}\loffset{0.9}{\fl{e}}\zw{e}\zw{g}\wh{j}\en\bar
+\KBw[I]{_J}{_d}{f}{_k}{}
+\finalbar
+\endextract
+\end{score}
+
+C 大调的副歌在第 2 小节完满结束后，第 3 小节突然出现 A\fl7——它与 C 大调毫无关系，却是 D\fl{} 大调的 V\up{7}。它的七音 G\fl{} 下行到 F、三音 C 上行到 D\fl，于是第 4 小节一落地，耳朵就接受了新的主音 D\fl。整个调升高了半音，听众感到情绪被“抬”了起来。在流行歌里，这一小节 A\fl7 常常由鼓的过门或一个短暂的停顿来代替，效果同样突然而有力。
 
 \section{半音中介与等音转调}
 
@@ -77,7 +109,7 @@ Am 有两个身份，所以在分析时要写出\textbf{双重级数}（vi = ii�
 
 减七和弦由四个小三度叠成，正好把八度等分成四份。它有一个奇妙的性质：\textbf{同一组音可以重新拼写成四个不同的减七和弦，每个都指向不同的主音}。
 
-\begin{ex}{表 12.2\quad 同一组音的四种拼写}
+\begin{ex}{表 12.3\quad 同一组音的四种拼写}
 \begin{tabular}{lll}
 \toprule
 拼写 & 组成音 & 作为导七和弦解决到 \\
@@ -89,6 +121,20 @@ Fdim7 & F A\fl{} C\fl{} E\fl\fl & G\fl（= F\sh） \\
 \bottomrule
 \end{tabular}
 \end{ex}
+
+\begin{score}{谱例 12.3\quad 同样四个键，两种拼写，两个去向}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\KBw[G\tsh dim7]{^G}{d}{f}{i}{vii\dm7}
+\KBw[Am]{H}{c}{e}{h}{i}\bar%|
+\KBw[Bdim7]{I}{d}{f}{_h}{vii\dm7}
+\KBw[C]{J}{c}{e}{g}{I}
+\finalbar
+\endextract
+\end{score}
+
+左边写成 G\sh dim7：根音 G\sh{} 是 A 的导音，上行到 A，F 下行到 E，和弦解决到 Am。右边把同样的四个键写成 Bdim7：现在 B 是 C 的导音，原来的 G\sh{} 写成了 A\fl{}（女高音），它下行到 G，和弦解决到 C。\textbf{音没有变，拼写变了，去向也就变了。}
 
 在钢琴上，这四个和弦按的是同样的四个键。作曲家可以把它当作 G\sh dim7 引入，再当作 Bdim7 解决，一下子从 A 小调转到 C 大调，或者转到更远的调。这就是\term{等音转调}{enharmonic modulation}。
 
@@ -104,9 +150,25 @@ Fdim7 & F A\fl{} C\fl{} E\fl\fl & G\fl（= F\sh） \\
   \item 用 2–4 个和弦反复的“垫奏”（vamp），让节奏先建立起来。
 \end{itemize}
 
+下面是“属音持续”式前奏的一个例子：左手的 G 一直不动，右手的和弦在它上面慢慢变化，最后落在 G7 上，把听众“送”进主歌的主和弦。
+
+\begin{score}{谱例 12.4\quad 属持续音上的四小节前奏（C 大调）}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBw{G}{d}{g}{i}{\rmfamily G}\bar
+\KBw{G}{e}{g}{j}{\rmfamily C/G}\bar
+\KBw{G}{f}{h}{j}{\rmfamily F/G}\bar
+\KBw{G}{f}{g}{i}{\rmfamily G7}
+\finalbar
+\endextract
+\end{score}
+
+C/G 和 F/G 的上方和弦都与低音 G 产生摩擦，可是因为 G 一直不动，耳朵始终把它当作“地面”；每一个和弦都在积蓄“要回到 C”的期待。第 4 小节 G7 一出现，导音 B 和七音 F 同时就位，主歌就可以开始了。
+
 \textbf{过渡段与转调}
 \begin{itemize}
-  \item 插入新调的 V7 是最简单的方法；
+  \item 插入新调的 V\up{7} 是最简单的方法；
   \item 让低音半音上行，把听众“带”进新调，例如低音 E–F–F\sh–G 进入 G 大调；
   \item 在最后一遍副歌升调前，留一小节空拍或鼓的过门。
 \end{itemize}
@@ -126,7 +188,7 @@ Fdim7 & F A\fl{} C\fl{} E\fl\fl & G\fl（= F\sh） \\
 \begin{itemize}
   \item 近关系调与原调调号相差不超过一个升降号，转调最自然。
   \item 共同和弦转调：找两个调的共同和弦作枢纽，写双重级数，再用完整终止确认新调。
-  \item 直接转调常在段落交界处使用，可以用新调 V7 或过门缓冲。
+  \item 直接转调常在段落交界处使用，可以用新调 V\up{7} 或过门缓冲。
   \item 半音中介带来强烈的色彩变化；减七和弦可以重新拼写，是等音转调的枢纽。
   \item 写转调时一定检查各声部音域。
 \end{itemize}

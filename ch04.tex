@@ -3,6 +3,7 @@
 \begin{goals}
 \begin{itemize}
   \item 理解“每个音都是一条线”的思维方式；
+  \item 分清四种声部运动方式，知道哪些组合要小心；
   \item 掌握四声部写作的基本规范和背后的道理；
   \item 用一套固定步骤平滑地连接原位三和弦；
   \item 把四声部写作直接用到弦乐四重奏和人声四部上。
@@ -19,6 +20,23 @@
 两种方法的和弦完全相同，可第二种听起来连贯得多，像几个人在一起唱歌。区别在哪里？
 \end{question}
 
+\begin{score}{谱例 4.1\quad 方法一（前两小节）与方法二（后两小节）}
+\grandstaff{0}{}
+\startextract
+\KBh[方法一]{J}{c}{e}{g}{I}
+\KBh{F}{f}{h}{j}{IV}\bar
+\KBh{G}{g}{i}{k}{V}
+\KBh{J}{c}{e}{g}{I}\bar%|
+\KBh[方法二]{J}{c}{e}{g}{I}
+\KBh{F}{c}{f}{h}{IV}\bar
+\KBh{G}{b}{d}{g}{V}
+\KBh{J}{c}{e}{g}{I}
+\finalbar
+\endextract
+\end{score}
+
+在谱上看，区别一目了然：方法一的右手是三条一起上下“平移”的线，像一个人拖着三个影子；方法二的右手是三条各走各的、几乎水平的线。
+
 \section{每个音都是一条线}
 
 上面方法二的秘诀，是把每个手指想象成一个歌手。歌手们一起唱时，每个人唱的是一条旋律线；所有人同时发出的音，碰巧组成了和弦。这种“横着看每一条线”的思维叫\term{声部进行}{voice leading}。
@@ -32,6 +50,34 @@
 \end{enumerate}
 
 回头看方法二：C 到 F 时，C 是共同音，保持不动；E 上行到 F，G 上行到 A，都只走了一步。这就是它听起来流畅的原因。
+
+\section{四种运动方式}
+
+任意两个声部从一个音程走到下一个音程，只有四种可能：
+
+\begin{score}{谱例 4.2\quad 两个声部的四种运动方式}
+\melody{0}{}
+\startextract
+\NOTEs\rn{平行}\zw{e}\wh{g}\en
+\NOTEs\zw{f}\wh{h}\en\bar
+\NOTEs\rn{同向}\zw{c}\wh{e}\en
+\NOTEs\zw{d}\wh{h}\en\bar
+\NOTEs\rn{反向}\zw{e}\wh{g}\en
+\NOTEs\zw{d}\wh{h}\en\bar
+\NOTEs\rn{斜向}\zw{e}\wh{g}\en
+\NOTEs\zw{e}\wh{h}\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{itemize}
+  \item \textbf{平行}：两个声部同方向移动，音程不变（三度 \ra 三度）。
+  \item \textbf{同向}：同方向移动，但音程变了（三度 \ra 五度）。
+  \item \textbf{反向}：一个上行、一个下行。两条线最独立。
+  \item \textbf{斜向}：一个声部不动，另一个移动。共同音保持时就会出现。
+\end{itemize}
+
+平行三度、六度非常好听，是写副旋律和二重唱的法宝（第 6 章）。要小心的是两种情况：\textbf{平行纯五度、纯八度}，以及外声部\textbf{同向进入}纯五度或纯八度（叫“隐伏五八度”或“直接五八度”）。下面一节解释原因。
 
 \section{四声部写作的基本规范}
 
@@ -50,6 +96,27 @@
 \end{tabular}
 \end{ex}
 
+\subsection*{排列：密集与开放}
+
+上方三个声部之间排得紧还是松，叫\textbf{排列}。
+
+\begin{score}{谱例 4.3\quad 密集排列、开放排列与错误的间距}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\SATBw[密集]{J}{c}{e}{g}{I}\bar%|
+\SATBw[开放]{J}{N}{e}{j}{I}\bar%|
+\SATBw[错误]{J}{N}{c}{l}{I}
+\finalbar
+\endextract
+\end{score}
+
+\begin{itemize}
+  \item \textbf{密集排列}：女高音、女低音、男高音挤在一个八度之内，相邻两个声部之间放不进别的和弦音。声音紧凑、明亮。
+  \item \textbf{开放排列}：上方三声部之间留有空隙（男高音 G 和女低音 E 之间还能放进一个 C）。声音宽阔、饱满。
+  \item \textbf{错误}：女高音 E5 和女低音 C4 相距十度，超过了八度，中间出现一个“空洞”，两个声部像是分属两个不同的乐队。
+\end{itemize}
+
 为什么上面三个声部彼此不宜超过八度，而低音可以离得远？这和第 1 章讲的泛音列有关：泛音在低处稀疏、在高处密集，所以低音区的音程要宽，高音区的音程可以窄。管弦乐队和合唱团的音响也是这样排的。
 
 \textbf{重复哪个音？}原位三和弦一般重复根音，因为根音最稳定。但\textbf{不要重复导音}：导音有强烈的上行倾向，两个声部都唱导音，就都想去主音，结果造成平行八度。
@@ -62,18 +129,42 @@
 
 这也解释了为什么流行和摇滚的“强力和弦”（根音加五音）满是平行五度：那里要的正是一条厚实的线，而不是独立的声部。规则服务于目的，目的不同，规则就不同。
 
-\begin{ex}{例 4.1\quad 一个错误的例子：男高音与男低音形成平行五度}
-\begin{tabular}{lcc}
+\begin{score}{谱例 4.4\quad I–ii 的错误写法（左）与改正（右）}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\SATBh[错误]{J}{N}{e}{j}{I}
+\SATBh{K}{a}{f}{k}{ii}\bar%|
+\SATBh[改正]{J}{N}{e}{j}{I}
+\SATBh{K}{M}{d}{h}{ii}
+\finalbar
+\endextract
+\end{score}
+
+左边的错误写法中，四个声部全部跟着低音一起上行：
+\begin{itemize}
+  \item 男低音 C3\ra D3、男高音 G3\ra A3：纯五度到纯五度，\textbf{平行五度}；
+  \item 男低音 C3\ra D3、女高音 C5\ra D5：纯八度（两个八度）到纯八度，\textbf{平行八度}。
+\end{itemize}
+弹一弹就会发现，第二个和弦像是第一个和弦被整体“抬”高了一格，四个声部变成了一块。
+
+右边的改正写法遵守了“根音相距二度时，上方声部与低音反向”的原则：低音上行，男高音、女低音、女高音全部下行到最近的和弦音（G\ra F、E\ra D、C\ra A）。现在男低音与女高音从八度变成十二度，男低音与男高音从五度变成三度，再也没有平行。
+
+\begin{ex}{表 4.2\quad 常见声部错误一览}
+\begin{tabular}{lp{9cm}}
 \toprule
-声部 & I（C） & ii（Dm） \\
+错误 & 说明 \\
 \midrule
-男高音 & G3 & A3 \\
-男低音 & C3 & D3 \\
+平行五度 / 八度 & 两个声部从纯五（八）度同向进行到纯五（八）度 \\
+隐伏五度 / 八度 & 外声部同向进入纯五（八）度，而女高音是跳进；女高音级进时一般可以接受 \\
+声部交叉 & 低声部高过相邻的高声部，例如女低音高过女高音 \\
+声部超越 & 下一个和弦中，一个声部越过了相邻声部上一个和弦的音 \\
+间距过大 & 女高音与女低音、女低音与男高音相距超过八度 \\
+重复导音 & V 和弦中两个声部都唱导音 \\
+增音程进行 & 声部中出现增二度、增四度等难唱的跳进（小调中尤其要注意，第 8 章） \\
 \bottomrule
 \end{tabular}
 \end{ex}
-
-C–G 是纯五度，D–A 也是纯五度，两声部同时上行，就形成平行五度。改正的办法通常是让上方声部与低音反向。
 
 \section{连接原位三和弦的步骤}
 
@@ -84,12 +175,25 @@ C–G 是纯五度，D–A 也是纯五度，两声部同时上行，就形成�
   \item \textbf{找共同音}。如果两个和弦根音相距四度或五度（如 C\ra F、G\ra C），它们有一个共同音，让同一个上方声部保持它。
   \item \textbf{其余两个上方声部走最近的路}，一般是级进。
   \item 如果两个和弦根音相距二度（如 F\ra G），它们没有共同音。这时让\textbf{三个上方声部都与低音反向}：低音上行，上方三个声部就都往下走到最近的和弦音。
-  \item \textbf{检查}：有没有平行五度、平行八度？导音有没有重复？声部有没有交叉？
+  \item 如果根音相距三度（如 C\ra Am），两个和弦有两个共同音，保持这两个音，第三个声部级进。
+  \item \textbf{检查}：有没有平行五度、平行八度？导音有没有重复？声部有没有交叉？间距是否合适？
 \end{enumerate}
 
 按这套步骤写出的 C 大调 I–IV–V–I：
 
-\begin{ex}{例 4.2\quad 四声部 I–IV–V–I}
+\begin{score}{谱例 4.5\quad 四声部 I–IV–V–I}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\SATBh{J}{N}{e}{j}{I}
+\SATBh{F}{a}{f}{j}{IV}\bar
+\SATBh{G}{N}{d}{i}{V}
+\SATBh{J}{N}{e}{j}{I}
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 4.3\quad 谱例 4.5 的各声部}
 \begin{tabular}{lcccc}
 \toprule
 声部 & I（C） & IV（F） & V（G） & I（C） \\
@@ -109,18 +213,34 @@ C–G 是纯五度，D–A 也是纯五度，两声部同时上行，就形成�
   \item V\ra I：导音 B 上行到 C；男高音的 G 是共同音，保持不动；女低音 D 上行到 E，补上三音，使最后的主和弦完整。
 \end{itemize}
 
+请单独唱一唱每个声部：女高音 C–C–B–C，女低音 E–F–D–E，男高音 G–A–G–G，都在三度以内移动，任何人都能轻松唱准；只有男低音在跳——它本来就负责根音，跳进正是它的“本职工作”。\textbf{上方声部像旋律，低音像骨架}，这就是四声部写作的基本样子。
+
 \begin{tryit}
 \begin{enumerate}
   \item 在 G 大调按同样的步骤写出 I–IV–V–I 四声部，并在键盘上弹出来。
-  \item 和三个同学一起唱例 4.2，每人一个声部。再唱一遍例 4.1，听平行五度那一下是不是“空”了一点。
+  \item 和三个同学一起唱谱例 4.5，每人一个声部。再唱一遍谱例 4.4 的错误写法，听平行五度那一下是不是“空”了一点。
+  \item 把谱例 4.5 的女高音改成从 E5 开始（E–F–D–E 那条线放到最上面），重新安排其余声部，检查有没有平行。
 \end{enumerate}
 \end{tryit}
 
 \section{键盘风格：右手三音、左手低音}
 
-流行和爵士伴奏最常见的写法，是右手弹三个音、左手弹低音。下面是爵士风格的一个例子，注意每个声部移动得多么少：
+流行和爵士伴奏最常见的写法，是右手弹三个音、左手弹低音。下面是爵士风格的一个例子，注意右手每个声部移动得多么少：
 
-\begin{ex}{例 4.3\quad 键盘风格的 Cmaj7–Am7–Dm7–G7–Cmaj7}
+\begin{score}{谱例 4.6\quad 键盘风格的 Cmaj7–Am7–Dm7–G7–Cmaj7}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBh{J}{e}{g}{i}{\rmfamily Cmaj7}
+\KBh{H}{e}{g}{j}{\rmfamily Am7}\bar
+\KBh{K}{d}{f}{j}{\rmfamily Dm7}
+\KBh{G}{d}{f}{i}{\rmfamily G7}\bar
+\KBw{J}{e}{g}{i}{\rmfamily Cmaj7}
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 4.4\quad 谱例 4.6 的各声部}
 \begin{tabular}{lccccc}
 \toprule
 声部 & Cmaj7 & Am7 & Dm7 & G7 & Cmaj7 \\
@@ -133,7 +253,7 @@ C–G 是纯五度，D–A 也是纯五度，两声部同时上行，就形成�
 \end{tabular}
 \end{ex}
 
-这里 Dm7 省略了五音 A。爵士和流行伴奏常省略五音，因为五音对和弦性质影响最小；三音和七音才决定和弦是大是小、是不是属七（第 13 章会细讲）。
+这里 Dm7 省略了五音 A，G7 省略了五音 D。爵士和流行伴奏常省略五音，因为五音对和弦性质影响最小；三音和七音才决定和弦是大是小、是不是属七（第 13 章会细讲）。再看右手的中声部和下声部：G–G–F–F–G、E–E–D–D–E，两条线一直保持三度平行，同进同退，听起来像两个和声歌手。
 
 \section{用到编配上：从四声部到弦乐四重奏和人声四部}
 
@@ -152,11 +272,29 @@ C–G 是纯五度，D–A 也是纯五度，两声部同时上行，就形成�
 \end{enumerate}
 \end{arrange}
 
+下面把谱例 4.5 原封不动地抄成弦乐四重奏总谱。请特别留意中提琴那一行：同样的 G3、A3，在中音谱号里写在第二线和第二间，和高音谱号、低音谱号都不一样。
+
+\begin{score}{谱例 4.7\quad 谱例 4.5 改写为弦乐四重奏}
+\instrumentnumber{4}
+\setname1{Vc.}\setname2{Vla.}\setname3{Vn.\,II}\setname4{Vn.\,I}
+\setclef1{\bass}\setclef2{\alto}\setclef3{\treble}\setclef4{\treble}
+\generalsignature{0}\generalmeter{\meterfrac44}
+\parindent 3em
+\startextract
+\NOtes\hu{J}&\hu{N}&\hu{e}&\hl{j}\en
+\NOtes\hu{F}&\hu{a}&\hu{f}&\hl{j}\en\bar
+\NOtes\hu{G}&\hu{N}&\hu{d}&\hl{i}\en
+\NOtes\hu{J}&\hu{N}&\hu{e}&\hl{j}\en
+\finalbar
+\endextract
+\end{score}
+
 \begin{pitfall}
 \begin{itemize}
   \item \textbf{只盯着竖的和弦，不看横的线。}每写完一句，单独唱一遍每个声部，看它是否像一条旋律。
   \item \textbf{重复导音。}V 和弦里的导音只能有一个。
   \item \textbf{声部交叉。}女低音高过女高音，耳朵会分不清谁是谁。初学阶段避免交叉。
+  \item \textbf{二度关系的和弦全体同向。}F\ra G、C\ra Dm 这类连接，上方声部跟着低音一起走，几乎一定会出平行五八度（谱例 4.4）。
   \item \textbf{把平行五度当成“绝对禁止”。}在古典四声部练习中要避免；在摇滚强力和弦和一些配器加厚手法里，它是刻意的选择。
 \end{itemize}
 \end{pitfall}
@@ -164,9 +302,10 @@ C–G 是纯五度，D–A 也是纯五度，两声部同时上行，就形成�
 \begin{summary}
 \begin{itemize}
   \item 声部进行的三原则：共同音保持、能级进就不跳进、外声部尽量反向。
+  \item 四种运动方式：平行、同向、反向、斜向；平行纯五、纯八度和外声部的隐伏五八度要小心。
   \item 四声部写作：上方三声部彼此不超过八度；原位三和弦重复根音；不重复导音；避免平行五八度，以保持声部独立。
-  \item 连接步骤：先写低音，四五度关系保留共同音，二度关系上方声部与低音反向，最后检查。
-  \item 四声部写作可直接对应弦乐四重奏与 SATB 合唱。
+  \item 连接步骤：先写低音，四五度关系保留共同音，二度关系上方声部与低音反向，三度关系保留两个共同音，最后检查。
+  \item 四声部写作可直接对应弦乐四重奏与 SATB 合唱；中提琴用中音谱号。
 \end{itemize}
 \end{summary}
 
@@ -182,9 +321,10 @@ C–G 是纯五度，D–A 也是纯五度，两声部同时上行，就形成�
 \textbf{提高}
 \begin{enumerate}[resume]
   \item 写出 C 大调 I–vi–IV–V–I 的四声部，要求女高音旋律只用级进。
+  \item 判断谱例 4.2 中每一组属于哪种运动方式，再自己各写一组同样运动方式的六度和五度。哪一组会构成平行五度？
 \end{enumerate}
 
 \textbf{编配}
 \begin{enumerate}[resume]
-  \item 把例 4.2 抄成弦乐四重奏总谱（中提琴用中音谱号），让会拉琴的同学试奏，听听与钢琴弹奏有什么不同。
+  \item 参照谱例 4.7，把你在第 3 题中写的 I–vi–IV–V–I 抄成弦乐四重奏总谱（中提琴用中音谱号），让会拉琴的同学试奏，听听与钢琴弹奏有什么不同。
 \end{enumerate}

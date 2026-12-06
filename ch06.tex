@@ -15,6 +15,17 @@
 答案是：F 只是从 E 走向 G 的路上\textbf{经过}了一下。耳朵知道它是“路过的”，不会把它当作和弦的一部分。
 \end{question}
 
+\begin{score}{谱例 6.1\quad 《欢乐颂》开头：F 是经过音}
+\grandstaff{0}{\meterfrac44}
+\startextract
+\Notes\zw{J}\wh{N}\nextstaff\cs{C}\qu{e}\en
+\Notes\sk\nextstaff\qu{e}\en
+\Notes\rn{经过音}\sk\nextstaff\qu{f}\en
+\Notes\sk\nextstaff\qu{g}\en
+\finalbar
+\endextract
+\end{score}
+
 \section{和弦音与非和弦音}
 
 旋律里的音大致分两类：属于当前和弦的叫\term{和弦音}{chord tone}，不属于的叫\term{非和弦音}{non-chord tone}。非和弦音不是错误，它们让旋律可以级进地流动，而不必只在和弦音之间跳来跳去。
@@ -37,7 +48,7 @@
 \midrule
 经过音 & 级进 & 同方向继续级进 & 多在弱拍 & C 和弦上 C–D–E 中的 D \\
 辅助音 & 级进 & 反方向回到原音 & 多在弱拍 & C 和弦上 E–F–E 中的 F \\
-倚音 & 跳进 & 级进（常反方向） & 强拍 & 从 C 跳到 F，再落到 E \\
+倚音 & 跳进 & 级进（常反方向） & 强拍 & 从 D 跳到 F，再落到 E \\
 挂留音 & 由前一和弦保持过来 & 级进下行解决 & 强拍 & 进入 G 和弦时保留 C，再落到 B \\
 先现音 & 级进 & 下一和弦到来时保持 & 弱拍 & G7 末尾提前唱出 C \\
 逃音 & 级进 & 反方向跳进 & 弱拍 & G\ra C 时旋律 D–E–C 中的 E \\
@@ -45,16 +56,48 @@
 \end{tabular}
 \end{ex}
 
+下面把表中的六个例子写成谱，每一组下方标出非和弦音的名称：
+
+\begin{score}{谱例 6.2\quad 六种非和弦音}
+\melody{0}{\meterfrac44}
+\startextract
+\Notes\cs{C}\qu{c}\rn{经过}\qu{d}\en\Notes\hu{e}\en\bar
+\Notes\cs{C}\qu{e}\rn{辅助}\qu{f}\en\Notes\hu{e}\en\bar
+\Notes\cs{G}\hu{d}\en\Notes\cs{C}\rn{倚音}\qu{f}\qu{e}\en
+\sysbreak
+\Notes\cs{F}\itieu0j\hl{j}\en\Notes\cs{G}\ttie0\rn{挂留}\ql{j}\ql{i}\en\bar
+\Notes\cs{G7}\hl{k}\en\Notes\rn{先现}\ql{j}\cs{C}\ql{j}\en\bar
+\Notes\cs{G}\qu{d}\rn{逃音}\qu{e}\en\Notes\cs{C}\hu{c}\en
+\finalbar
+\endextract
+\end{score}
+
 几个形象的比喻：
 \begin{itemize}
   \item \textbf{经过音}像走楼梯时踩过的中间台阶；
   \item \textbf{辅助音}像出门又回来拿东西，从原地出发再回到原地；
   \item \textbf{倚音}像一声叹息，落在强拍上，制造短暂的“刺痛”再解决，所以非常有表现力；
   \item \textbf{挂留音}像舍不得离开，新和弦来了，它还停在原处，过一会儿才落下；
-  \item \textbf{先现音}像抢话，下一个和弦还没来，它先说出来了。
+  \item \textbf{先现音}像抢话，下一个和弦还没来，它先说出来了；
+  \item \textbf{逃音}像迈出一步又突然改变主意，从别的方向跳回来。
 \end{itemize}
 
+对照谱例 6.2，你会发现一个规律：\textbf{经过音、辅助音、逃音都落在弱拍，听起来轻巧；倚音和挂留音落在强拍，听起来有分量、带感情}。这就是为什么抒情歌曲的高潮处特别爱用倚音和挂留音——它们本身就带着“叹息”的味道。
+
 此外还有一种特殊情况：\term{持续音}{pedal point}。低音保持一个音不动，上方的和弦照常变化。它常用在前奏、尾声，或需要积蓄期待的段落里。
+
+\begin{score}{谱例 6.3\quad 主持续音：低音 C 保持不动}
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBh{J}{e}{g}{j}{\rmfamily C}
+\KBh{J}{f}{h}{j}{\rmfamily F/C}\bar
+\KBh{J}{f}{g}{i}{\rmfamily G7/C}
+\KBh{J}{e}{g}{j}{\rmfamily C}
+\finalbar
+\endextract
+\end{score}
+
+右手和弦从 C 走到 F、G7 再回到 C，左手的 C 却纹丝不动。中间两个和弦与低音 C 产生了摩擦，可是因为低音一直不变，耳朵仍然把 C 当作“地面”，摩擦反而成了一种温和的张力。
 
 \subsection*{挂留音的三步}
 
@@ -64,13 +107,42 @@
   \item \textbf{挂留}：和弦换了，它保持不动，成为不协和音；
   \item \textbf{解决}：它级进下行，落到新和弦的和弦音上。
 \end{enumerate}
-例如 F 和弦里的 C（五音）保持到 G 和弦上（C 对 G 是四度，不协和），然后下行到 B（三音），这就是“4–3 挂留”。
+
+\begin{score}{谱例 6.4\quad 4–3 挂留：预备、挂留、解决}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\NOtes\rn{IV}\rnb{预备}\zhl{F}\hu{a}\nextstaff\zhl{f}\itieu0j\hu{j}\en
+\NOtes\rn{V\fig{4}{}}\rnb{挂留}\zhl{G}\hu{N}\nextstaff\zhl{d}\ttie0\qu{j}\en
+\NOtes\rn{\fig{3}{}}\rnb{解决}\sk\nextstaff\qu{i}\en\bar
+\NOtes\rn{I}\zw{J}\wh{N}\nextstaff\zw{e}\wh{j}\en
+\finalbar
+\endextract
+\end{score}
+
+F 和弦里的 C（五音）保持到 G 和弦上。C 与低音 G 构成四度，不协和；然后它下行到 B（三音），四度变成三度。这就是“4–3 挂留”，数字表示挂留音与低音的音程从 4 变成 3。注意其余三个声部在 G 和弦一到就换好了，只有女高音“迟到”半拍。
 
 \section{从挂留到 sus 和弦}
 
 流行音乐里常见的 Gsus4（G–C–D）就是把“4–3 挂留”的那个 C 固定下来，写进和弦名称。区别在于：古典挂留一定要解决，而流行音乐里的 sus4 常常不解决，或者解决之后又回去，挂留音本身变成了一种开放、悬浮的音色。
 
 add9 和弦（如 Cadd9 = C–E–G–D）也可以这样理解：原本只是经过或辅助的 D 被固定下来，成为和弦的一种色彩。
+
+\begin{score}{谱例 6.5\quad Gsus4–G–C（左）与 C–Cadd9–C（右）}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\KBh{G}{d}{g}{j}{\rmfamily Gsus4}
+\KBh{G}{d}{g}{i}{\rmfamily G}
+\KBw{J}{e}{g}{j}{\rmfamily C}\bar%|
+\KBh{J}{e}{g}{j}{\rmfamily C}
+\KBh{J}{e}{g}{k}{\rmfamily Cadd9}
+\KBw{J}{e}{g}{j}{\rmfamily C}
+\finalbar
+\endextract
+\end{score}
+
+左边的 Gsus4 里，C 代替了三音 B，和弦既不大也不小，像一个没说完的句子；C 落到 B 时，G 大三和弦才“显形”。右边的 Cadd9 只是把最高音从 C 抬到 D，和弦一下子变得明亮、透气——很多流行抒情歌的前奏，钢琴或吉他弹的正是这样的 add9。
 
 很多“现代和声”的音响，其实都是古老的非和弦音被“定格”了。
 
@@ -83,7 +155,18 @@ add9 和弦（如 Cadd9 = C–E–G–D）也可以这样理解：原本只是�
 
 \section{分析一段旋律}
 
-\begin{ex}{例 6.1\quad 标出非和弦音（答案见附录）}
+\begin{score}{谱例 6.6\quad 标出非和弦音（答案见附录）}
+\grandstaff{0}{\meterfrac44}
+\startextract
+\Notes\wh{J}\nextstaff\cs{C}\qu{c}\qu{d}\qu{e}\qu{g}\en\bar
+\Notes\wh{F}\nextstaff\cs{F}\qu{h}\qu{g}\qu{h}\itieu0j\ql{j}\en\bar
+\Notes\wh{G}\nextstaff\cs{G7}\ttie0\ql{j}\ql{i}\ql{k}\ql{m}\en\bar
+\NOtes\wh{J}\nextstaff\cs{C}\wh{l}\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 6.2\quad 谱例 6.6 的和弦与旋律}
 \begin{tabular}{lcccc}
 \toprule
 小节 & 1 & 2 & 3 & 4 \\
@@ -94,7 +177,7 @@ add9 和弦（如 Cadd9 = C–E–G–D）也可以这样理解：原本只是�
 \end{tabular}
 \end{ex}
 
-提示：先在每个小节里圈出和弦音，剩下的音用表 6.1 判断类型。第 3 小节的 C 从哪里来、往哪里去，是解题的关键。
+提示：先在每个小节里圈出和弦音，剩下的音用表 6.1 判断类型。第 3 小节的 C 从哪里来、往哪里去，是解题的关键。另外请留意第 3 小节最后的 F：它是 G7 的七音，下一小节落到了 E——这正是第 3 章讲过的七音解决。
 
 \section{用到编配上：写副旋律}
 
@@ -113,10 +196,41 @@ add9 和弦（如 Cadd9 = C–E–G–D）也可以这样理解：原本只是�
 \textbf{一个简单的入门方法}：在主旋律每个乐句末尾的长音处，写一个两三拍的小“回应”，就像对唱中的应和。熟练之后，再写贯穿全句的副旋律。
 \end{arrange}
 
+下面为第 2 章谱例 2.4 的旋律写一条大提琴副旋律（上方是主旋律，下方是副旋律）：
+
+\begin{score}{谱例 6.7\quad 主旋律与大提琴副旋律}
+\grandstaff{0}{\meterfrac44}
+\startextract
+\Notes\hu{J}\nextstaff\cs{C}\qu{e}\en
+\Notes\sk\nextstaff\qu{g}\en
+\Notes\ql{L}\nextstaff\hl{j}\en
+\Notes\ql{N}\nextstaff\sk\en\bar
+\Notes\hl{a}\nextstaff\cs{Am}\qu{h}\en
+\Notes\sk\nextstaff\qu{g}\en
+\Notes\ql{N}\nextstaff\hu{e}\en
+\Notes\ql{L}\nextstaff\sk\en\bar
+\Notes\hl{a}\nextstaff\cs{F}\qu{f}\en
+\Notes\sk\nextstaff\qu{h}\en
+\Notes\hu{I}\nextstaff\cs{G7}\qu{g}\en
+\Notes\sk\nextstaff\qu{f}\en\bar
+\NOtes\wh{J}\nextstaff\cs{C}\wh{e}\en
+\finalbar
+\endextract
+\end{score}
+
+逐小节看这条副旋律是怎样“对话”的：
+\begin{itemize}
+  \item \textbf{第 1、2 小节}：主旋律前两拍在动（E–G、A–G），大提琴用长音陪着；主旋律在后两拍停在长音上，大提琴马上接过话头，用 E–G、G–E 两个音“回应”。两条线轮流说话，谁也不抢谁。
+  \item \textbf{第 3 小节}：主旋律一直在动，大提琴就安静地用两个二分音符 A、B 托住它。B 是 G7 的三音（导音），与主旋律的 F 构成三全音。
+  \item \textbf{第 4 小节}：三全音 B–F 向内收拢成 C–E（第 3 章），两条线同时到家。
+\end{itemize}
+再检查音程：两条线大多相距六度、十度（复合三度）或八度，八度只出现在一方保持不动的时候，不会形成平行八度。
+
 \begin{pitfall}
 \begin{itemize}
   \item \textbf{看到不在和弦里的音就换和弦。}很多音只是经过音，没必要为它单独配和弦。
   \item \textbf{挂留音往上解决。}古典风格中挂留音应下行解决。
+  \item \textbf{挂留没有预备。}古典风格的挂留音必须先在前一个和弦里作为和弦音出现；突然在强拍上出现的不协和音是倚音，不是挂留音。
   \item \textbf{副旋律和主旋律节奏完全一样。}那只是给主旋律加了一个和声声部，而不是副旋律。
 \end{itemize}
 \end{pitfall}
@@ -124,8 +238,8 @@ add9 和弦（如 Cadd9 = C–E–G–D）也可以这样理解：原本只是�
 \begin{summary}
 \begin{itemize}
   \item 判断非和弦音：看拍位、时值和前后是否级进。
-  \item 六种常见非和弦音：经过音、辅助音、倚音、挂留音、先现音、逃音；另有持续音。
-  \item sus4 和 add9 可以理解为被“定格”的挂留音和经过音。
+  \item 六种常见非和弦音：经过音、辅助音、倚音、挂留音、先现音、逃音；另有持续音。弱拍上的非和弦音轻巧，强拍上的有分量。
+  \item 挂留音要经过预备、挂留、解决三步；sus4 和 add9 可以理解为被“定格”的挂留音和经过音。
   \item 副旋律要节奏互补、多用三六度和反向、音区错开。
 \end{itemize}
 \end{summary}
@@ -135,16 +249,17 @@ add9 和弦（如 Cadd9 = C–E–G–D）也可以这样理解：原本只是�
 
 \textbf{基础}
 \begin{enumerate}
-  \item 完成例 6.1 的分析，标出每个非和弦音的类型。
+  \item 完成谱例 6.6 的分析，标出每个非和弦音的类型。
   \item 在 G 大调写出一个“4–3 挂留”：写出预备、挂留、解决三个和弦。
 \end{enumerate}
 
 \textbf{提高}
 \begin{enumerate}[resume]
   \item 在 C–Am–F–G 上写一条 4 小节旋律，要求至少包含经过音、辅助音、倚音各一个，并标注出来。
+  \item 把谱例 6.7 的副旋律改写成在主旋律\textbf{上方}的长笛声部，保持节奏互补的原则。
 \end{enumerate}
 
 \textbf{编配}
 \begin{enumerate}[resume]
-  \item 为第 5 章练习 4 中的循环写一条 8 小节副旋律（任选一件旋律乐器），让同学试奏。
+  \item 为第 5 章练习 5 中的循环写一条 8 小节副旋律（任选一件旋律乐器），让同学试奏。
 \end{enumerate}

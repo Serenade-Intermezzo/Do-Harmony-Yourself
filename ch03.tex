@@ -2,8 +2,8 @@
 
 \begin{goals}
 \begin{itemize}
-  \item 解释 V7 为什么强烈地想回到 I；
-  \item 掌握导音和七音的解决方向；
+  \item 解释 V\up{7} 为什么强烈地想回到 I；
+  \item 掌握导音和七音的解决方向，并能在四声部中正确写出 V\up{7}–I；
   \item 认识六种终止式，并能凭耳朵分辨主要的几种；
   \item 用配器手段加强或改变终止的效果。
 \end{itemize}
@@ -25,9 +25,27 @@ C–F–G7–C \qquad C–F–C–G \qquad C–F–G7–Am
 
 B 到 F 的距离是三个全音，所以叫\term{三全音}{tritone}。它把八度正好分成两半，是调内最不稳定的音程。在 C 大调音阶里，只有 B 和 F 这一对音构成三全音，所以\textbf{只要听到 B–F 一起响，耳朵就会联想到 C 大调的属和弦}。
 
-这根“弹簧”怎么松开？最自然的办法是两个音各走半音，向内收拢：
+这根“弹簧”怎么松开？最自然的办法是两个音各走半音。有趣的是，三全音有两种写法，解决的方向正好相反：
 
-\begin{ex}{例 3.1\quad G7 解决到 C}
+\begin{score}{谱例 3.1\quad 三全音的两种解决}
+\melody{0}{}
+\startextract
+\NOTEs\rn{减五度}\zw{i}\wh{m}\en
+\NOTEs\rn{大三度}\zw{j}\wh{l}\en\bar
+\NOTEs\rn{增四度}\zw{f}\wh{i}\en
+\NOTEs\rn{小六度}\zw{e}\wh{j}\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{itemize}
+  \item 写成\textbf{减五度}（B 在下、F 在上）时，两个音\textbf{向内收拢}：B 上行到 C，F 下行到 E，得到大三度 C–E。
+  \item 写成\textbf{增四度}（F 在下、B 在上）时，两个音\textbf{向外张开}：F 下行到 E，B 上行到 C，得到小六度 E–C。
+\end{itemize}
+
+无论哪种写法，B 都上行、F 都下行。这两个音的去向是固定的，记住它们，就记住了属七和弦解决的核心。
+
+\begin{ex}{表 3.1\quad G7 解决到 C}
 \begin{tabular}{lll}
 \toprule
 G7 中的音 & 走到 C 和弦中的音 & 说明 \\
@@ -46,16 +64,39 @@ G（低音） & C & 低音下行五度 \\
   \item \term{七音}{seventh}：和弦的第七个音（G7 中的 F），习惯上向下级进解决。
 \end{itemize}
 
-再加上低音从 G 下行五度到 C，三股力量同时指向 C，这就是 V7–I 如此有力的原因。
+再加上低音从 G 下行五度到 C，三股力量同时指向 C，这就是 V\up{7}–I 如此有力的原因。
+
+\subsection*{在四声部里写 V\up{7}–I}
+
+四声部有四个声部，属七和弦正好有四个音。但如果让导音上行、七音下行、五音也按最近的路走，原位 V\up{7} 解决到原位 I 时，主和弦常常会“缺”一个音。下面是两种标准写法：
+
+\begin{score}{谱例 3.2\quad 原位 V\up{7}–I 的两种写法}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\SATBh[完整]{G}{d}{f}{i}{V\up{7}}
+\SATBh[不完整]{J}{c}{e}{j}{I}\bar%|
+\SATBh[不完整]{G}{N}{f}{i}{V\up{7}}
+\SATBh[完整]{J}{N}{e}{j}{I}
+\finalbar
+\endextract
+\end{score}
+
+\begin{itemize}
+  \item \textbf{第一种}：V\up{7} 四个音俱全（G–D–F–B）。导音 B 上行到 C，七音 F 下行到 E，五音 D 也下行到 C。结果主和弦是 C–C–E–C：三个根音、一个三音，\textbf{省略了五音}。
+  \item \textbf{第二种}：V\up{7} 省略五音 D，重复根音（G–G–F–B）。男高音的 G 是共同音，保持不动，于是主和弦 C–G–E–C 四个音俱全。
+\end{itemize}
+
+两种写法都完全正确，省略的总是\textbf{五音}——五音对和弦的性质影响最小（第 1 章）。宁可少一个五音，也不要让导音或七音走错方向。
 
 \begin{note}[关于严格写作]
-在古典四声部写作里，导音和七音通常按上面的方向解决。因此原位 V7 走到原位 I 时，I 常常省掉五音、重复根音。流行和爵士音乐则更自由：七音可以延迟解决，甚至一直保留作为色彩。
+在古典四声部写作里，导音和七音通常按上面的方向解决。不过当导音在内声部时，它有时可以下行三度到主和弦的五音，以便得到完整的主和弦，这叫“自由导音”。流行和爵士音乐则更自由：七音可以延迟解决，甚至一直保留作为色彩。
 \end{note}
 
 \begin{tryit}
 \begin{enumerate}
   \item 只弹 B 和 F 两个音，然后让它们分别走到 C 和 E。再试着让它们走到 C\sh{} 和 E\sh{}，或者别的地方。哪一种最“舒服”？
-  \item 写出 F 大调的 V7，找出它的三全音，并写出解决。
+  \item 写出 F 大调的 V\up{7}，找出它的三全音，并分别按谱例 3.2 的两种写法写出解决。
 \end{enumerate}
 \end{tryit}
 
@@ -63,20 +104,59 @@ G（低音） & C & 低音下行五度 \\
 
 \term{终止式}{cadence}是乐句结尾处的和声公式。要注意：终止不只是两个和弦，还要看它们是否落在乐句末尾、是否在强拍上、旋律是否也停下来了。
 
-\begin{ex}{表 3.1\quad 六种常见终止式}
-\begin{tabular}{p{3.2cm}p{2.6cm}p{6.4cm}}
+\begin{ex}{表 3.2\quad 六种常见终止式}
+\begin{tabular}{p{3.2cm}p{2.8cm}p{6.2cm}}
 \toprule
-类型 & 例子（C 大调） & 条件与听感 \\
+类型 & 例子 & 条件与听感 \\
 \midrule
-完全正格终止 PAC & G7 \ra C & V(7) 与 I 都是原位，最高声部落在主音 C；像句号，最完整 \\
+完全正格终止 PAC & G(7) \ra C & V\up{(7)} 与 I 都是原位，最高声部落在主音 C；像句号，最完整 \\
 不完全正格终止 IAC & G \ra C，旋律落在 E & 也是 V–I，但不满足 PAC 的全部条件；像分号，有归宿但没说死 \\
 半终止 HC & C–F–G & 停在 V 上；像问号，期待下文 \\
-弗里吉亚半终止 & 小调中 Dm/F \ra E & 小调的 iv\up{6}–V，低音半音下行；巴洛克音乐常见 \\
+弗里吉亚半终止 & A 小调中 Dm/F \ra E & 小调的 iv\up{6}–V，低音半音下行；巴洛克音乐常见 \\
 变格终止 PC & F \ra C & IV–I；柔和，像“阿门”，常接在正格终止之后作补充 \\
 阻碍终止 DC & G7 \ra Am & 期待回到 I 却转到 vi；像话锋一转，用来延长乐句 \\
 \bottomrule
 \end{tabular}
 \end{ex}
+
+下面把六种终止都写成四声部。请每一组都弹几遍，用耳朵记住它们的“标点”：
+
+\begin{score}{谱例 3.3\quad 六种终止式（前三组 C 大调）}
+\grandstaff{0}{}
+\startextract
+\SATBh[PAC]{G}{d}{g}{i}{V}
+\SATBh{J}{e}{g}{j}{I}\bar%|
+\SATBh[IAC]{G}{b}{g}{k}{V}
+\SATBh{J}{c}{g}{l}{I}\bar%|
+\SATBh[HC]{F}{f}{h}{j}{IV}
+\SATBh{G}{d}{g}{i}{V}
+\finalbar
+\endextract
+\end{score}
+
+\begin{score}{谱例 3.4\quad 六种终止式（续；第一组为 A 小调）}
+\grandstaff{0}{}
+\startextract
+\SATBh[弗里吉亚]{M}{d}{h}{k}{iv\up{6}}
+\SATBh{L}{b}{^g}{l}{V}\bar%|
+\SATBh[PC]{F}{f}{h}{j}{IV}
+\SATBh{J}{e}{g}{j}{I}\bar%|
+\SATBh[DC]{G}{d}{f}{i}{V\up{7}}
+\SATBh{H}{c}{e}{j}{vi}
+\finalbar
+\endextract
+\end{score}
+
+逐组细看，每一种终止都有自己的“签名”：
+
+\begin{itemize}
+  \item \textbf{PAC}：低音 G\ra C 下行五度（这里写成上行四度），女高音 B\ra C 以导音解决到主音。两个外声部都“到家”了，所以最完满。
+  \item \textbf{IAC}：和弦同样是 V–I，导音 B（男高音）照样上行到 C，但女高音从 D 走到 E，停在主和弦的三音上。耳朵知道到家了，却觉得“还可以再说一句”。
+  \item \textbf{HC}：IV\ra V 是上行二度，上方三声部全部下行，与低音反向。停在 V 上，像把一个问题悬在空中。
+  \item \textbf{弗里吉亚半终止}：低音 F\ra E 半音下行，女高音 D\ra E 上行，两个外声部从六度扩展到八度，像一扇门缓缓打开。它的名字来自弗里吉亚调式中“降二级到主音”的半音（第 11 章）。
+  \item \textbf{PC}：F\ra C，女高音的 C 保持不动，只有内声部 A\ra G、F\ra E 轻轻下滑，没有导音，所以温和，常被唱成“阿门”。
+  \item \textbf{DC}：V\up{7} 的导音 B 照常上行到 C，七音 F 照常下行到 E，可是低音没有下行五度到 C，而是上行到 A。所有上方声部都“守规矩”，只有低音“走错了门”，所以我们会感到意外而不是错误。注意 vi 和弦里\textbf{重复的是三音 C}，这是阻碍终止的标准写法：导音必须上行到 C，五音 D 最近的路也是 C。
+\end{itemize}
 
 记忆的诀窍是把它们和标点对应起来：PAC 是句号，HC 是问号，DC 是“然而”。
 
@@ -89,8 +169,16 @@ G（低音） & C & 低音下行五度 \\
   \item 如果不稳：停在 V 上是半终止；本来要回 I 却去了一个小三和弦（通常是 vi），是阻碍终止。
 \end{enumerate}
 
+\subsection*{终止的强弱}
+
+把这几种终止按“结束感”从强到弱排一排，大致是：
+\begin{center}
+PAC \quad > \quad IAC \quad > \quad PC \quad > \quad DC \quad > \quad HC
+\end{center}
+作曲家很少一上来就用 PAC。一段音乐常常先用 HC 或 IAC 收住前面的乐句，留下悬念，把最完满的 PAC 留到段落最后。第 7 章的“平行乐段”就是这种安排最典型的例子。
+
 \begin{tryit}[：改结尾]
-找一个同学，一人弹，一人听。把“C–Am–F–G7–?”最后一个和弦分别弹成 C、Am，或者干脆停在 G7 上，让对方说出是哪种终止。
+找一个同学，一人弹，一人听。把“C–Am–F–G7–?”最后一个和弦分别弹成 C、Am，或者干脆停在 G7 上，让对方说出是哪种终止。再试着把最后的 C 弹成女高音落在 E 或 G 上，听 PAC 和 IAC 的区别。
 \end{tryit}
 
 \section{用到编配上：用乐器强化终止}
@@ -105,19 +193,24 @@ G（低音） & C & 低音下行五度 \\
 \end{itemize}
 
 记住：配器能放大和声本来的含义，也能改变它的方向。一个 PAC 如果全体乐器突然停下、只剩一件乐器轻轻奏出主和弦，听起来就不再是凯旋，而是安静的告别。
+
+\textbf{一个实用细节}：终止和弦落下之后，不要让所有乐器同时“断”掉。低音和最高声部多保持一拍，内声部先收，结尾会更干净；反过来，如果想要一个“戛然而止”的效果，就让全体在同一个短促的音上一起结束。
 \end{arrange}
 
 \begin{pitfall}
 \begin{itemize}
   \item \textbf{只要是 V–I 就叫 PAC。}旋律不落在主音、或者和弦有转位，就只是 IAC。
   \item \textbf{在乐句中间也找终止。}终止只出现在乐句结尾，乐句中间的 V–I 只是普通的和声连接。
-  \item \textbf{把七音往上解决。}古典风格里 V7 的七音应下行；往上走会听起来别扭。
+  \item \textbf{把七音往上解决。}古典风格里 V\up{7} 的七音应下行；往上走会听起来别扭。
+  \item \textbf{为了和弦完整而让导音乱走。}原位 V\up{7}–I 中宁可省略五音，也要保证导音上行、七音下行（谱例 3.2）。
+  \item \textbf{阻碍终止中重复了 vi 的根音。}V\up{7}–vi 中导音要上行到主音，vi 和弦通常重复三音。
 \end{itemize}
 \end{pitfall}
 
 \begin{summary}
 \begin{itemize}
-  \item V7 中的三全音（C 大调里的 B–F）是调内最不稳定的音程，导音上行、七音下行使它解决到 I。
+  \item V\up{7} 中的三全音（C 大调里的 B–F）是调内最不稳定的音程：减五度向内收、增四度向外张，导音总是上行、七音总是下行。
+  \item 四声部原位 V\up{7}–I 常省略五音：完整 V\up{7} 解决到不完整 I，或不完整 V\up{7} 解决到完整 I。
   \item 终止式是乐句的标点：PAC 像句号，HC 像问号，DC 像话锋一转，PC 柔和收束。
   \item 分辨终止时，先看最后一个和弦是否稳定，再看前一个和弦和旋律末音。
   \item 配器可以放大或改变终止的效果。
@@ -129,7 +222,7 @@ G（低音） & C & 低音下行五度 \\
 
 \textbf{基础}
 \begin{enumerate}
-  \item 写出 G 大调和 B\fl{} 大调的 V7，标出其中的三全音，写出它们解决到 I 的方向。
+  \item 写出 G 大调和 B\fl{} 大调的 V\up{7}，标出其中的三全音，写出它们解决到 I 的方向。
   \item 在 F 大调写出 PAC、IAC、HC、DC 各一个（每个两到四个和弦）。
 \end{enumerate}
 
@@ -137,6 +230,7 @@ G（低音） & C & 低音下行五度 \\
 \begin{enumerate}[resume]
   \item 为什么阻碍终止常常走向 vi？（提示：比较 vi 和 I 的共享音。）
   \item 下面的乐句结尾是什么终止：C–Am–Dm–G，最后的 G 落在第 4 小节强拍并持续一整小节？
+  \item 把谱例 3.3 的 PAC 改写到 D 大调，并检查导音是否上行。
 \end{enumerate}
 
 \textbf{编配}

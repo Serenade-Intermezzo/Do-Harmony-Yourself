@@ -14,6 +14,7 @@
 \hypersetup{pdftitle={Do Harmony Yourself：和声与编配}}
 
 \linespread{1.35}
+\raggedbottom
 \setlength{\parskip}{0.3em}
 \setlist{itemsep=0.2em,topsep=0.4em,leftmargin=2em}
 \renewcommand{\arraystretch}{1.25}
@@ -62,19 +63,87 @@
 \newtcolorbox{summary}{colback=sum, colframe=black!60, title={本章小结}}
 \newtcolorbox{note}[1][注]{colback=white, colframe=black!40, title={#1}}
 
+% ---------- 五线谱（MusiXTeX，单遍编译即可，无需 musixflx） ----------
+\usepackage{etoolbox}
+\usepackage{musixtex}
+% MusiXTeX 自带 \sh \fl \na（给音符加升降号，带参数）。先保存下来，
+% 在 music 环境内部恢复；正文中则改为下面的“文字版”升降号。
+\let\mxsh\sh \let\mxfl\fl \let\mxna\na
+\let\sh\relax \let\fl\relax \let\na\relax
+
 % ---------- 乐理记号 ----------
-\newcommand{\sh}{\ensuremath{\sharp}}        % 升号
-\newcommand{\fl}{\ensuremath{\flat}}         % 降号
-\newcommand{\na}{\ensuremath{\natural}}      % 还原号
-\newcommand{\dm}{\ensuremath{^{\circ}}}      % 减三和弦 / 减七
-\newcommand{\hd}{\textsuperscript{\o}}       % 半减七
+\newcommand{\tsh}{\ensuremath{\sharp}}       % 文字版升号（谱例标签里也可用）
+\newcommand{\tfl}{\ensuremath{\flat}}        % 文字版降号
+\newcommand{\tna}{\ensuremath{\natural}}     % 文字版还原号
+\newcommand{\sh}{\tsh}                       % 升号，如 F\sh
+\newcommand{\fl}{\tfl}                       % 降号，如 B\fl、\fl VII
+\newcommand{\na}{\tna}                       % 还原号
+\makeatletter
+% 减和弦 / 半减和弦记号。紧跟数字 7 时，7 与 ° / ø 一起上标，避免“符号上、数字下”的错位：
+%   vii\dm → vii°    vii\dm7 → vii°⁷    ii\hd7 → iiø⁷    C\hd7 → Cø⁷
+\newcommand{\dm}{\@ifnextchar7{\dm@seven}{\ensuremath{^{\circ}}}}
+\def\dm@seven7{\ensuremath{^{\circ7}}}
+\newcommand{\hd}{\@ifnextchar7{\hd@seven}{\ensuremath{^{\text{\o}}}}}
+\def\hd@seven7{\ensuremath{^{\text{\o}7}}}
+\makeatother
 \newcommand{\fig}[2]{\ensuremath{^{#1}_{#2}}} % 数字低音，如 V\fig{6}{5}
-\newcommand{\up}[1]{\ensuremath{^{#1}}}      % 上标，如 I\up{6}
-\newcommand{\ra}{\ensuremath{\rightarrow}}
+\newcommand{\up}[1]{\ensuremath{^{\mathrm{#1}}}} % 级数上标，如 I\up{6}、V\up{7}、IV\up{maj7}
+\newcommand{\ra}{\unskip\,\ensuremath{\rightarrow}\,\ignorespaces} % 箭头两侧统一留细空，避免“X →Y”式错位
 \newcommand{\term}[2]{\textbf{#1}（#2）}       % 术语首次出现：中文（英文）
+\newcommand{\dyn}[1]{\textbf{\textit{#1}}}     % 力度记号，如 \dyn{mp}
 
 % 谱例表格：居中、加题注
 \newenvironment{ex}[1]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\small\textbf{#1}\par\smallskip}{\end{minipage}\par\medskip}
+
+% ---------- 五线谱谱例 ----------
+% 音高字母（MusiXTeX 绝对音高，大谱表与单行谱通用）：
+%   C2=C D2=D E2=E F2=F G2=G A2=H B2=I | C3=J D3=K E3=L F3=M G3=N A3=a B3=b
+%   C4=c D4=d E4=e F4=f G4=g A4=h B4=i | C5=j D5=k E5=l F5=m G5=n A5=o B5=p C6=q
+%   低音谱表五线 = G I K M a；高音谱表五线 = e g i k m。
+%   升降号写在音高前：^f = 升 F，_b = 降 B，=f = 还原 F，>f = 重升，<b = 重降
+%   （同一小节内同一音只需写一次）。千万不要在音高前写 ' 或 `，它们在 MusiXTeX 中表示移八度。
+%   一个和弦里有两个以上相距六度以内的升降号时，要错开排列，避免叠在一起：
+%   \fl{i}\loffset{0.9}{\fl{g}}\loffset{1.8}{\fl{e}}\zw{c}\zw{e}\zw{g}\wh{i}（必要时先加 \hsk 留出空间）。
+% 环境：\begin{score}{谱例 4.2\quad 标题} ... \end{score}
+\AtBeginEnvironment{music}{\let\sh\mxsh\let\fl\mxfl\let\na\mxna\nobarnumbers}
+\newenvironment{score}[1]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering\small\textbf{#1}\par\smallskip
+  \begin{music}\parindent0pt\normalmusicsize}{\end{music}\end{minipage}\par\medskip}
+% 谱表设置：\grandstaff{调号}{拍号}（大谱表，下低音谱号、上高音谱号）；
+%           \melody{调号}{拍号}（单行高音谱表）；\bassline{调号}{拍号}（单行低音谱表）。
+%   调号：正数为升号个数，负数为降号个数；拍号如 \meterfrac44，留空则不写拍号。
+\newcommand{\grandstaff}[2]{\instrumentnumber{1}\setstaffs1{2}\setclef1{\bass\treble}%
+  \generalsignature{#1}\generalmeter{#2}}
+\newcommand{\melody}[2]{\instrumentnumber{1}\setstaffs1{1}\setclef1{\treble}%
+  \generalsignature{#1}\generalmeter{#2}}
+\newcommand{\bassline}[2]{\instrumentnumber{1}\setstaffs1{1}\setclef1{\bass}%
+  \generalsignature{#1}\generalmeter{#2}}
+% 谱下标签：\rn{级数}（第一行）、\rnb{功能等}（第二行）；谱上和弦记号：\cs{C7}。
+%   标签以音符为中心对齐；若低音有很多加线，可在谱例中重设位置，如 \def\rnpos{-10}\def\rnbpos{-14}。
+\newcommand{\rnpos}{-9}
+\newcommand{\rnbpos}{-13}
+\newcommand{\cspos}{13}
+\newcommand{\rn}[1]{\ccharnote{\rnpos}{\kern1.2\internote\small\rmfamily #1}}
+\newcommand{\rnb}[1]{\ccharnote{\rnbpos}{\kern1.2\internote\footnotesize\rmfamily #1}}
+\newcommand{\cs}[1]{\ccharnote{\cspos}{\kern1.2\internote\small\sffamily #1}}
+\newcommand{\lyr}[1]{\zcharnote{-4}{\footnotesize\rmfamily #1}} % 单行谱下方的唱名/注释
+% 四声部和弦（按 低音、男高音、女低音、女高音 的顺序填音高，最后一个参数是级数标签；
+%   可选参数是第二行标签，如功能 T/PD/D）：\SATBh[PD]{K}{d}{f}{j}{ii\up{7}}
+%   \SATBw 全音符  \SATBh 二分音符  \SATBhp 附点二分  \SATBq 四分音符
+% 注意：宏定义里换谱表必须写 \nextstaff（直接写 | 在宏中无效）。
+\newcommand{\lab}[2]{\rn{#2}\ifstrempty{#1}{}{\rnb{#1}}}
+% 四声部/键盘式和弦的列宽：默认 \Notes；标签较长时可在谱例里写 \let\colsp\NOtes 加宽
+\newcommand{\colsp}{\Notes}
+\newcommand{\SATBw}[6][]{\NOtes\lab{#1}{#6}\zw{#2}\wh{#3}\nextstaff\zw{#4}\wh{#5}\en}
+\newcommand{\SATBh}[6][]{\colsp\lab{#1}{#6}\zhl{#2}\hu{#3}\nextstaff\zhl{#4}\hu{#5}\en}
+\newcommand{\SATBhp}[6][]{\colsp\lab{#1}{#6}\zhlp{#2}\hup{#3}\nextstaff\zhlp{#4}\hup{#5}\en}
+\newcommand{\SATBq}[6][]{\colsp\lab{#1}{#6}\zql{#2}\qu{#3}\nextstaff\zql{#4}\qu{#5}\en}
+% 键盘式：左手一个低音，右手三个音的柱式和弦（[第二行标签] 低音, 右手低, 中, 高, 标签）
+\newcommand{\KBh}[6][]{\colsp\lab{#1}{#6}\ha{#2}\nextstaff\zh{#3}\zh{#4}\hu{#5}\en}
+\newcommand{\KBw}[6][]{\NOtes\lab{#1}{#6}\wh{#2}\nextstaff\zw{#3}\zw{#4}\wh{#5}\en}
+\newcommand{\KBq}[6][]{\colsp\lab{#1}{#6}\qa{#2}\nextstaff\zq{#3}\zq{#4}\qu{#5}\en}
+\newcommand{\finalbar}{\setdoubleBAR}
+% 换行：长谱例分成几行（每行都重新画谱号和调号，不再画拍号）
+\newcommand{\sysbreak}{\endextract\par\medskip\generalmeter{}\startextract}
 
 \begin{document}
 

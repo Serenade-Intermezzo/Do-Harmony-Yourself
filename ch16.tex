@@ -18,17 +18,21 @@
 
 《欢乐颂》主题的前 8 小节（C 大调，4/4 拍，每拍一个音，第 4、8 小节有附点节奏）：
 
-\begin{ex}{例 16.1\quad 旋律（唱名与音名）}
-\begin{tabular}{lcccc}
-\toprule
-小节 & 1 & 2 & 3 & 4 \\
-旋律 & E E F G & G F E D & C C D E & E. D D \\
-\midrule
-小节 & 5 & 6 & 7 & 8 \\
-旋律 & E E F G & G F E D & C C D E & D. C C \\
-\bottomrule
-\end{tabular}
-\end{ex}
+\begin{score}{谱例 16.1\quad 《欢乐颂》主题前 8 小节（C 大调，谱上为基础版和声）}
+\melody{0}{\meterfrac44}
+\startextract
+\Notes\cs{C}\qu{e}\qu{e}\qu{f}\qu{g}\en\bar
+\Notes\cs{G7}\qu{g}\qu{f}\qu{e}\qu{d}\en\bar
+\Notes\cs{C}\qu{c}\qu{c}\qu{d}\qu{e}\en\bar
+\Notes\cs{C}\qup{e}\en\notes\cu{d}\en\Notes\cs{G}\hu{d}\en
+\sysbreak
+\Notes\cs{C}\qu{e}\qu{e}\qu{f}\qu{g}\en\bar
+\Notes\cs{G7}\qu{g}\qu{f}\qu{e}\qu{d}\en\bar
+\Notes\cs{C}\qu{c}\qu{c}\qu{d}\qu{e}\en\bar
+\Notes\cs{G7}\qup{d}\en\notes\cu{c}\en\Notes\cs{C}\hu{c}\en
+\finalbar
+\endextract
+\end{score}
 
 先用第 9 章的方法观察：
 \begin{itemize}
@@ -41,13 +45,13 @@
 
 用最少的和弦，先保证终止正确：
 
-\begin{ex}{例 16.2\quad 基础版和声}
+\begin{ex}{表 16.1\quad 基础版和声（即谱例 16.1 谱上的和弦记号）}
 \begin{tabular}{lcccccccc}
 \toprule
 小节 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\
 \midrule
 和弦 & C & G7 & C & C – G & C & G7 & C & G7 – C \\
-级数 & I & V7 & I & I – V & I & V7 & I & V7 – I \\
+级数 & I & V\up{7} & I & I – V & I & V\up{7} & I & V\up{7} – I \\
 \bottomrule
 \end{tabular}
 \end{ex}
@@ -60,45 +64,64 @@
 
 按第 5 章的方法，让低音变成一条旋律。目标是一条以级进为主、与旋律常常反向的线：
 
-\begin{ex}{例 16.3\quad 改进版和声（每小节两个和弦）}
+\begin{ex}{表 16.2\quad 改进版和声（每小节两个和弦）}
 \begin{tabular}{lcccc}
 \toprule
 小节 & 1 & 2 & 3 & 4 \\
 \midrule
 和弦 & C – F/A & G7/B – G7 & C – G/B & Am – G \\
-级数 & I – IV\up{6} & V\fig{6}{5} – V7 & I – V\up{6} & vi – V \\
+级数 & I – IV\up{6} & V\fig{6}{5} – V\up{7} & I – V\up{6} & vi – V \\
 低音 & C – A & B – G & C – B & A – G \\
 \midrule
 小节 & 5 & 6 & 7 & 8 \\
 \midrule
 和弦 & C – F/A & G7/B – G7 & C – Dm/F & G7 – C \\
-级数 & I – IV\up{6} & V\fig{6}{5} – V7 & I – ii\up{6} & V7 – I \\
+级数 & I – IV\up{6} & V\fig{6}{5} – V\up{7} & I – ii\up{6} & V\up{7} – I \\
 低音 & C – A & B – G & C – F & G – C \\
 \bottomrule
 \end{tabular}
 \end{ex}
 
+把旋律和新的低音线放在一起看：
+
+\begin{score}{谱例 16.2\quad 旋律与改进后的低音线}
+\grandstaff{0}{\meterfrac44}
+\startextract
+\Notes\hu{J}\nextstaff\cs{C}\qu{e}\en\Notes\sk\nextstaff\qu{e}\en\Notes\hu{H}\nextstaff\cs{F/A}\qu{f}\en\Notes\sk\nextstaff\qu{g}\en\bar
+\Notes\hu{I}\nextstaff\cs{G7/B}\qu{g}\en\Notes\sk\nextstaff\qu{f}\en\Notes\hu{G}\nextstaff\cs{G7}\qu{e}\en\Notes\sk\nextstaff\qu{d}\en\bar
+\Notes\hu{J}\nextstaff\cs{C}\qu{c}\en\Notes\sk\nextstaff\qu{c}\en\Notes\hu{I}\nextstaff\cs{G/B}\qu{d}\en\Notes\sk\nextstaff\qu{e}\en\bar
+\Notes\hu{H}\nextstaff\cs{Am}\qup{e}\en\notes\sk\nextstaff\cu{d}\en\Notes\hu{G}\nextstaff\cs{G}\hu{d}\en
+\sysbreak
+\Notes\hu{J}\nextstaff\cs{C}\qu{e}\en\Notes\sk\nextstaff\qu{e}\en\Notes\hu{H}\nextstaff\cs{F/A}\qu{f}\en\Notes\sk\nextstaff\qu{g}\en\bar
+\Notes\hu{I}\nextstaff\cs{G7/B}\qu{g}\en\Notes\sk\nextstaff\qu{f}\en\Notes\hu{G}\nextstaff\cs{G7}\qu{e}\en\Notes\sk\nextstaff\qu{d}\en\bar
+\Notes\hu{J}\nextstaff\cs{C}\qu{c}\en\Notes\sk\nextstaff\qu{c}\en\Notes\hu{F}\nextstaff\cs{Dm/F}\qu{d}\en\Notes\sk\nextstaff\qu{e}\en\bar
+\Notes\hu{G}\nextstaff\cs{G7}\qup{d}\en\notes\sk\nextstaff\cu{c}\en\Notes\hu{J}\nextstaff\cs{C}\hu{c}\en
+\finalbar
+\endextract
+\end{score}
+
 看看用到了哪些工具：
 \begin{itemize}
   \item 第 1–2 小节：低音 C–A–B 级进，第一转位（F/A、G7/B）让低音不必跳动；
-  \item 第 3–4 小节：低音 C–B–A–G 级进下行，正是第 5 章例 5.1 的写法；第 4 小节以 vi–V 构成半终止；
-  \item 第 7 小节：ii\up{6}（Dm/F）的低音 F 级进到 G，旋律的 E 是辅助音；
-  \item 第 8 小节：V7–I 构成完全正格终止。
+  \item 第 3–4 小节：低音 C–B–A–G 级进下行，正是第 5 章谱例 5.5 的写法；第 4 小节以 vi–V 构成半终止；
+  \item 第 7 小节：ii\up{6}（Dm/F）的低音 F 级进到 G，旋律的 E 是辅助音（D–E–D）；
+  \item 再看旋律与低音的方向：第 1 小节旋律 E–E–F–G 上行，低音 C–A 下行；第 3–4 小节旋律 C–C–D–E 上行，低音 C–B–A–G 一路下行。两条外声部大部分时间\textbf{反向}进行，这正是第 5 章说的“低音与旋律反向”；
+  \item 第 8 小节：V\up{7}–I 构成完全正格终止。
 \end{itemize}
 
 \section{第四步：编配规划}
 
 假设编制是弦乐四重奏，我们让主题演奏两遍，再加一个尾声。
 
-\begin{ex}{表 16.1\quad 编配规划}
+\begin{ex}{表 16.3\quad 编配规划}
 \begin{tabular}{lp{2.1cm}p{2.4cm}p{2.4cm}p{2.3cm}l}
 \toprule
 段落 & 第一小提琴 & 第二小提琴 & 中提琴 & 大提琴 & 力度 \\
 \midrule
-前奏 2 小节 & 休止 & 休止 & C–G 长音 & C 持续音 & p \\
-第一遍 8 小节 & 旋律 & 和声长音 & 和声长音 & 例 16.3 的低音 & mp \\
-第二遍 8 小节 & 旋律高八度 & 副旋律 & 拨奏分解和弦 & 低音 & mf–f \\
-尾声 3 小节 & 主音长音 & 和声 & 和声 & C–F–G–C & 渐弱至 p \\
+前奏 2 小节 & 休止 & 休止 & C–G 长音 & C 持续音 & \dyn{p} \\
+第一遍 8 小节 & 旋律 & 和声长音 & 和声长音 & 谱例 16.2 的低音 & \dyn{mp} \\
+第二遍 8 小节 & 旋律高八度 & 副旋律 & 拨奏分解和弦 & 低音 & \dyn{mf}–\dyn{f} \\
+尾声 3 小节 & C–D–C–B–C & E–F–F–F–E & G–A–A\fl–G & C–F–F–G–C & 渐弱至 \dyn{p} \\
 \bottomrule
 \end{tabular}
 \end{ex}
@@ -109,7 +132,7 @@
 
 先写外声部（旋律和低音），再填内声部。下面是第一遍前 3 小节的四个声部，内声部用二分音符，每半小节一个和弦：
 
-\begin{ex}{例 16.4\quad 第一遍第 1–3 小节（实际音）}
+\begin{ex}{表 16.4\quad 第一遍第 1–3 小节各声部（实际音）}
 \begin{tabular}{lcccccc}
 \toprule
  & \multicolumn{2}{c}{第 1 小节} & \multicolumn{2}{c}{第 2 小节} & \multicolumn{2}{c}{第 3 小节} \\
@@ -123,6 +146,29 @@
 \end{tabular}
 \end{ex}
 
+\begin{score}{谱例 16.3\quad 弦乐四重奏总谱：第一遍第 1–3 小节}
+\instrumentnumber{4}
+\setname1{Vc.}\setname2{Vla.}\setname3{Vn.\,II}\setname4{Vn.\,I}
+\setclef1{\bass}\setclef2{\alto}\setclef3{\treble}\setclef4{\treble}
+\generalsignature{0}\generalmeter{\meterfrac44}
+\parindent 3em
+\startextract
+\Notes\hu{J}&\hl{c}&\hu{g}&\ql{l}\en
+\Notes\sk&\sk&\sk&\ql{l}\en
+\Notes\hu{H}&\hl{c}&\hu{h}&\ql{m}\en
+\Notes\sk&\sk&\sk&\ql{n}\en\bar
+\Notes\hu{I}&\hl{d}&\hu{f}&\ql{n}\en
+\Notes\sk&\sk&\sk&\ql{m}\en
+\Notes\hu{G}&\hu{b}&\hu{f}&\ql{l}\en
+\Notes\sk&\sk&\sk&\ql{k}\en\bar
+\Notes\hu{J}&\hl{c}&\hu{e}&\ql{j}\en
+\Notes\sk&\sk&\sk&\ql{j}\en
+\Notes\hu{I}&\hu{N}&\hu{d}&\ql{k}\en
+\Notes\sk&\sk&\sk&\ql{l}\en
+\finalbar
+\endextract
+\end{score}
+
 逐步检查（第 4 章）：
 \begin{itemize}
   \item C\ra F/A：中提琴的 C 是共同音，保持不动；
@@ -134,7 +180,22 @@
 
 \textbf{副旋律}（第 6 章）：第二遍时，第二小提琴在第一小提琴旋律的下方，主要以三度和六度跟随；在第 4 小节和第 8 小节旋律停住的长音处，第二小提琴写两三个音的小“回应”。中提琴改为拨奏分解和弦，提供节奏感。
 
-\textbf{尾声}（第 11 章）：把结尾的终止扩展成 C–Dm/F–Fm–G7–C。借用的小下属 Fm 带来 A\fl，形成第二小提琴 A–A\fl–G 的半音下行线，让结尾多一分温柔与回味。
+\textbf{尾声}（第 11 章）：把结尾的终止扩展成 C–Dm/F–Fm–G7–C。借用的小下属 Fm 带来 A\fl，形成中提琴 G–A–A\fl–G 的半音线，让结尾多一分温柔与回味。
+
+\begin{score}{谱例 16.4\quad 尾声的和声骨架（第一小提琴、第二小提琴在上，中提琴、大提琴在下）}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\SATBh{J}{N}{e}{j}{I}
+\SATBh{F}{a}{f}{k}{ii\up{6}}\bar
+\SATBh{F}{_a}{f}{j}{iv}
+\SATBh{G}{N}{f}{i}{V\up{7}}\bar
+\SATBw{J}{N}{e}{j}{I}
+\finalbar
+\endextract
+\end{score}
+
+尾声的每一个声部都有自己的小旋律：第一小提琴 C–D–C–B–C 围绕主音画了一个圈；第二小提琴 E–F–F–F–E，F 在 Fm 里保持、在 G7 里变成七音，最后下行到 E；中提琴 G–A–A\fl–G 先升后降，中间那一步 A\ra A\fl{} 就是整个尾声色彩变暗的瞬间；大提琴 C–F–F–G–C 稳稳地托住全局。
 
 \section{第七步：检查与试奏}
 

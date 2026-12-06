@@ -24,6 +24,20 @@
 
 和弦的根音不在最低处时，就叫\term{转位}{inversion}。决定转位的只是\textbf{最低的那个音}，上方的音怎么排都不影响。
 
+\begin{score}{谱例 5.1\quad 三和弦与七和弦的转位}
+\grandstaff{0}{}
+\startextract
+\KBw{J}{e}{g}{j}{I}
+\KBw{L}{g}{j}{l}{I\up{6}}
+\KBw{N}{c}{e}{g}{I\fig{6}{4}}\bar
+\KBw{G}{f}{i}{k}{V\up{7}}
+\KBw{I}{d}{f}{g}{V\fig{6}{5}}
+\KBw{K}{f}{g}{i}{V\fig{4}{3}}
+\KBw{M}{g}{i}{k}{V\fig{4}{2}}
+\finalbar
+\endextract
+\end{score}
+
 \begin{ex}{表 5.1\quad 三和弦与七和弦的转位}
 \begin{tabular}{llll}
 \toprule
@@ -45,19 +59,57 @@ G7/F & F（七音） & V\fig{4}{2}（或 V\up{2}） & 七和弦第三转位 \\
   \item \textbf{数字记号}（I\up{6}）来自巴洛克时期的“数字低音”。数字表示低音上方有哪些音程：6 表示有一个六度，\fig{6}{4} 表示有六度和四度。你不必记住它的历史，只要会读就行。
 \end{itemize}
 
+\subsection*{数字是怎么来的}
+
+以谱例 5.1 为例，从低音往上数：
+\begin{itemize}
+  \item C/E：低音 E 上方有 G（三度）和 C（六度）。完整写法是 \fig{6}{3}，习惯上省掉 3，只写 6。
+  \item C/G：低音 G 上方有 C（四度）和 E（六度），所以写 \fig{6}{4}。
+  \item G7/B：低音 B 上方有 D（三度）、F（五度）、G（六度）。最有特点的是五度和六度，所以写 \fig{6}{5}。
+  \item G7/D：低音 D 上方有 F（三度）、G（四度）、B（六度），写 \fig{4}{3}；G7/F：低音 F 上方有 G（二度）、B（四度）、D（六度），写 \fig{4}{2}。
+\end{itemize}
+记忆口诀：七和弦的三种转位从 \fig{6}{5} 到 \fig{4}{3} 再到 \fig{4}{2}，数字一路变小，就像低音一步步爬上和弦。
+
 \section{第一转位：让低音走起来}
 
 原位和弦很稳，但低音只能在根音之间跳来跳去。第一转位让低音可以\textbf{级进}，同时比原位“轻”一点，适合放在乐句中间。
 
 最常用的例子是 ii\up{6}（C 大调中的 Dm/F）：低音 F 级进上行到 V 的 G，非常顺。
 
+\begin{score}{谱例 5.2\quad I–ii–V–I（左）与 I–ii\up{6}–V–I（右）}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\SATBh{J}{N}{e}{j}{I}
+\SATBh{K}{M}{d}{h}{ii}\bar
+\SATBh{G}{N}{d}{i}{V}
+\SATBh{J}{N}{e}{j}{I}\bar%|
+\SATBh{J}{N}{e}{j}{I}
+\SATBh{M}{a}{d}{k}{ii\up{6}}\bar
+\SATBh{N}{b}{d}{k}{V}
+\SATBh{J}{c}{e}{j}{I}
+\finalbar
+\endextract
+\end{score}
+
+把两句的低音分别唱出来：左边是 C–D–G–C，中间有一个下行五度的大跳；右边是 C–F–G–C，F\ra G 只走一步。再看右边的女高音 C–D–D–C：低音从 F 级进到 G 时，女高音的 D 保持不动（斜向运动），等低音跳回 C 时，女高音才下行回到 C。两条外声部一动一静，交替前进。ii\up{6} 的低音 F 是属准备功能的“代表音”——第四级，它和第五级之间只有一个全音，所以\textbf{第四级 \ra 第五级}的低音进行，几乎是所有半终止和正格终止前最常见的一步。
+
+\subsection*{第一转位的重复音}
+
+原位三和弦重复根音；第一转位就不一定了。经验是：
+\begin{itemize}
+  \item 大三和弦、小三和弦的第一转位，\textbf{重复哪个音都可以}，最常见的是重复女高音或根音；谱例 5.2 的 ii\up{6} 重复了根音 D。
+  \item \textbf{不要重复导音}。V\up{6}（G/B）的低音 B 就是导音，上方不能再出现 B。
+  \item vii\ensuremath{^{\circ6}}（Bdim/D）中通常重复低音 D（三音），避免重复 B 或 F 这两个“有倾向的音”。
+\end{itemize}
+
 \begin{tryit}
-比较 C–Dm–G–C 和 C–Dm/F–G–C 的低音。哪一个低音线更像旋律？
+比较 C–Dm–G–C 和 C–Dm/F–G–C 的低音。哪一个低音线更像旋律？再试试 C–G/B–C，低音 C–B–C 是一个下方辅助音，像一次轻轻的点头。
 \end{tryit}
 
 \section{四六和弦：一个容易被误会的和弦}
 
-第二转位的低音是和弦的五音，听起来不太稳定。因此在古典风格里，四六和弦几乎只出现在下面四种场合：
+第二转位的低音是和弦的五音，低音上方是一个纯四度。在古典风格里，低音上方的纯四度被看作不协和音程，所以四六和弦听起来不太稳定，几乎只出现在下面四种场合：
 
 \begin{ex}{表 5.2\quad 四种四六和弦}
 \begin{tabular}{p{2.2cm}p{3.3cm}p{2.1cm}p{5.2cm}}
@@ -72,7 +124,46 @@ G7/F & F（七音） & V\fig{4}{2}（或 V\up{2}） & 七和弦第三转位 \\
 \end{tabular}
 \end{ex}
 
+\begin{score}{谱例 5.3\quad 终止四六与经过四六}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\SATBh{F}{a}{f}{j}{IV}
+\SATBh[终止四六]{G}{N}{e}{j}{I\fig{6}{4}}
+\SATBh{G}{N}{d}{i}{V}
+\SATBh{J}{N}{e}{j}{I}\bar%|
+\SATBh{J}{N}{e}{j}{I}
+\SATBh[经过四六]{K}{N}{d}{i}{V\fig{6}{4}}
+\SATBh{L}{N}{c}{j}{I\up{6}}
+\finalbar
+\endextract
+\end{score}
+
+\begin{score}{谱例 5.4\quad 辅助四六与琶音四六}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\SATBh{J}{N}{e}{j}{I}
+\SATBh[辅助四六]{J}{a}{f}{j}{IV\fig{6}{4}}
+\SATBh{J}{N}{e}{j}{I}\bar%|
+\SATBh{J}{c}{e}{g}{I}
+\SATBh{L}{c}{e}{g}{I\up{6}}
+\SATBh[琶音四六]{N}{c}{e}{g}{I\fig{6}{4}}
+\finalbar
+\endextract
+\end{score}
+
+逐一细看：
+\begin{itemize}
+  \item \textbf{终止四六}：低音 G 在 I\fig{6}{4} 和 V 上保持不动，上方的 E\ra D、C\ra B 同时下行一步。也就是说，C/G 里的 C 和 E 只是两个落在强拍上的“倚音”（第 6 章），它们一落下，G 和弦就露出了真面目。
+  \item \textbf{经过四六}：低音 C–D–E 级进上行，中间的 G/D 只是“路过”；上方的女高音 C–B–C、女低音 E–D–C 也都是级进。把 G/D 拿掉，C 到 C/E 照样成立，它只是把空隙填平了。
+  \item \textbf{辅助四六}：低音 C 一直不动，上方的 E–F–E、G–A–G 像在原地点头。它其实是在主和弦上方做了一次“辅助音”装饰，常用在乐曲开头或结尾的主持续音上。
+  \item \textbf{琶音四六}：上方和弦不变，只有低音 C–E–G 分解开来。这是低音在“弹和弦”，耳朵仍然听到一个主和弦，所以不需要特别处理。
+\end{itemize}
+
 最重要的是\textbf{终止四六}。C/G 的音是 C、E、G，看起来就是主和弦。可是请弹 C/G–G7–C 并注意：C/G 一出现，你感到的是“快到了，还差一步”，而不是“到家了”。原因是低音 G 已经是属音，上方的 C 和 E 只是两个倚音，马上要下行到 B 和 D，变成 G 和弦。
+
+正因如此，很多教材把终止四六记作 V\fig{6}{4}–\fig{5}{3}，意思是“一个 V 和弦，上方先唱六度和四度，再落到五度和三度”。两种记法本书都会用到，你要知道它们说的是同一件事。
 
 这个例子告诉我们一件重要的事：\textbf{判断功能不能只看音的集合，还要看它在句子里的位置}。这和第 1 章的结论一脉相承。
 
@@ -80,21 +171,30 @@ G7/F & F（七音） & V\fig{4}{2}（或 V\up{2}） & 七和弦第三转位 \\
 
 在一首歌里，听众最容易注意到的是最高的旋律和最低的低音。所以低音线写得好不好，对整体效果影响很大。
 
-\begin{ex}{例 5.1\quad 一条级进下行的低音线}
-\begin{tabular}{lcccccccc}
-\toprule
-和弦 & C & G/B & Am & Am/G & F & C/E & Dm7 & G7 \\
-低音 & C & B & A & G & F & E & D & G \\
-\bottomrule
-\end{tabular}
-\end{ex}
+\begin{score}{谱例 5.5\quad 一条级进下行的低音线}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBh{J}{e}{g}{j}{\rmfamily C}
+\KBh{I}{d}{g}{i}{\rmfamily G/B}\bar
+\KBh{H}{e}{h}{j}{\rmfamily Am}
+\KBh{G}{e}{h}{j}{\rmfamily Am/G}\bar
+\KBh{F}{f}{h}{j}{\rmfamily F}
+\KBh{E}{e}{g}{j}{\rmfamily C/E}
+\sysbreak
+\KBh{D}{f}{h}{j}{\rmfamily Dm7}
+\KBh{G}{f}{g}{i}{\rmfamily G7}\bar
+\KBw{J}{e}{g}{j}{\rmfamily C}
+\finalbar
+\endextract
+\end{score}
 
-这条低音从 C 一路级进下行到 D，最后跳到 G 准备回家。和弦本身都很普通，连贯感几乎全部来自低音。许多抒情歌曲的前奏就是这样写的。
+这条低音从 C 一路级进下行到 D，最后跳到 G 准备回家。和弦本身都很普通，连贯感几乎全部来自低音。再看右手：它几乎一直待在 E–A–C 附近，变化很小。\textbf{低音在走，右手在等}，一动一静，正好互补。许多抒情歌曲的前奏就是这样写的。
 
 设计低音线的两条经验：
 \begin{enumerate}
   \item \textbf{和旋律反向。}旋律上行时，低音最好下行，反之亦然。
-  \item \textbf{跳进后反向级进。}低音大跳之后，用反方向的级进“补回来”，线条会更平衡。
+  \item \textbf{跳进后反向级进。}低音大跳之后，用反方向的级进“补回来”，线条会更平衡。谱例 5.5 末尾从 D 上跳到 G 之后，再上行四度到 C 结束，就是一个例外：终止处的低音跳进是“回家”的标志，不必补回。
 \end{enumerate}
 
 \begin{tryit}
@@ -121,9 +221,37 @@ G7/F & F（七音） & V\fig{4}{2}（或 V\up{2}） & 七和弦第三转位 \\
 \textbf{低音区的一条铁律}：大约 C3 以下，不要把音排成密集的三度。低音区的三度会互相“打架”，声音发浑。还记得泛音列下宽上窄吗？低音区要用八度、五度这样宽的音程。
 \end{arrange}
 
+下面是同一个 C–G–Am–F 循环的两种电贝斯写法（按电贝斯的谱面记谱，实际发音低一个八度）。第一行只用根音和五音，第二行在每小节最后一拍加入经过音，把下一个和弦的根音“引”出来：
+
+\begin{score}{谱例 5.6\quad 电贝斯：根音–五音（第一行）与加经过音（第二行）}
+\bassline{0}{\meterfrac44}
+\startextract
+\Notes\cs{C}\qu{J}\ql{N}\qu{J}\ql{N}\en\bar
+\Notes\cs{G}\qu{G}\ql{K}\qu{G}\ql{K}\en\bar
+\Notes\cs{Am}\qu{H}\ql{L}\qu{H}\ql{L}\en\bar
+\Notes\cs{F}\qu{F}\qu{J}\qu{F}\qu{J}\en
+\sysbreak
+\Notes\cs{C}\qu{J}\ql{L}\ql{N}\ql{a}\en\bar
+\Notes\cs{G}\ql{N}\ql{K}\qu{I}\qu{_I}\en\bar
+\Notes\cs{Am}\qu{H}\qu{J}\ql{L}\ql{N}\en\bar
+\Notes\cs{F}\ql{M}\qu{J}\qu{H}\qu{I}\en
+\finalbar
+\endextract
+\end{score}
+
+第二行的设计思路：
+\begin{itemize}
+  \item 第 1 小节 C–E–G–A，最后的 A 比下一个根音 G 高一个全音，从上方“落”进 G；
+  \item 第 2 小节 G–D–B–B\fl，B\fl{} 是半音经过音，把低音从 B 滑进第 3 小节的 A；
+  \item 第 3 小节 A–C–E–G，G 从上方级进到第 4 小节的 F；
+  \item 第 4 小节 F–C–A–B，B 是导音，从下方半音“推”回循环开头的 C。
+\end{itemize}
+每小节第一拍都落在和弦根音上，保证和声清楚；最后一拍则负责“牵线搭桥”。这就是流行贝斯最常用的思路。
+
 \begin{pitfall}
 \begin{itemize}
   \item \textbf{把所有 C/G 都当成稳定的主和弦。}在 V 之前出现的 C/G 多半是终止四六，功能上属于属和弦。
+  \item \textbf{随意使用四六和弦。}古典风格中，四六和弦只出现在终止、经过、辅助、琶音四种场合；在其他地方用，低音上方的四度会显得“悬空”。
   \item \textbf{低音线只会弹根音。}可以，但会很呆板。试着加转位和经过音。
   \item \textbf{低音提琴忘了移八度。}低音提琴谱上写的 C3，实际发出的是 C2。
 \end{itemize}
@@ -131,11 +259,11 @@ G7/F & F（七音） & V\fig{4}{2}（或 V\up{2}） & 七和弦第三转位 \\
 
 \begin{summary}
 \begin{itemize}
-  \item 转位只由最低音决定；斜杠记号写低音，数字记号写低音上方的音程。
-  \item 第一转位让低音可以级进，ii\up{6} 是最常用的属准备和弦之一。
-  \item 四六和弦有终止、经过、辅助、琶音四种用法；终止四六虽然由 I 的音组成，却属于属功能。
+  \item 转位只由最低音决定；斜杠记号写低音，数字记号写低音上方的音程（6、\fig{6}{4}、\fig{6}{5}、\fig{4}{3}、\fig{4}{2}）。
+  \item 第一转位让低音可以级进，ii\up{6} 是最常用的属准备和弦之一；第一转位不要重复导音。
+  \item 四六和弦有终止、经过、辅助、琶音四种用法；终止四六虽然由 I 的音组成，却属于属功能，也可记作 V\fig{6}{4}–\fig{5}{3}。
   \item 低音是第二条旋律：与旋律反向，跳进后反向级进。
-  \item 低音区音程要宽，避免密集三度。
+  \item 低音区音程要宽，避免密集三度；电贝斯每小节第一拍落根音，最后一拍用经过音连接。
 \end{itemize}
 \end{summary}
 
@@ -151,6 +279,7 @@ G7/F & F（七音） & V\fig{4}{2}（或 V\up{2}） & 七和弦第三转位 \\
 \textbf{提高}
 \begin{enumerate}[resume]
   \item 判断两个四六和弦的类型：C–C/G–G7–C 中的 C/G；C–G/D–C/E 中的 G/D。
+  \item 在 G 大调写一个四声部的 IV–I\fig{6}{4}–V–I，检查终止四六的两个“倚音”是否都下行解决。
 \end{enumerate}
 
 \textbf{编配}

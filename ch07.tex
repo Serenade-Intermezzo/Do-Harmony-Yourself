@@ -27,7 +27,25 @@
   \item 后句以完全正格终止结束，像给出回答。
 \end{itemize}
 
-\begin{ex}{例 7.1\quad 平行乐段的和声骨架（每小节一个和弦）}
+下面是一个原创的平行乐段，第一行是前句，第二行是后句：
+
+\begin{score}{谱例 7.1\quad 一个平行乐段（C 大调）}
+\melody{0}{\meterfrac44}
+\startextract
+\Notes\cs{C}\rn{I}\qu{e}\qu{g}\ql{j}\qu{g}\en\bar
+\Notes\cs{F}\rn{IV}\qu{h}\ql{j}\en\Notes\hu{h}\en\bar
+\Notes\cs{C}\rn{I}\qu{g}\qu{e}\qu{g}\ql{j}\en\bar
+\NOtes\cs{G}\rn{V}\rnb{半终止}\wh{k}\en
+\sysbreak
+\Notes\cs{C}\rn{I}\qu{e}\qu{g}\ql{j}\qu{g}\en\bar
+\Notes\cs{F}\rn{IV}\qu{h}\ql{j}\en\Notes\hu{h}\en\bar
+\Notes\cs{G7}\rn{V\up{7}}\hl{k}\en\Notes\hl{i}\en\bar
+\NOtes\cs{C}\rn{I}\rnb{PAC}\wh{j}\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 7.1\quad 谱例 7.1 的和声骨架（每小节一个和弦）}
 \begin{tabular}{lcccccccc}
 \toprule
 小节 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\
@@ -39,7 +57,19 @@
 \end{tabular}
 \end{ex}
 
-前句停在 G 上，像在问“然后呢？”；后句同样开头，最后用 G7–C 回答。你会发现，许多儿歌、民歌和流行歌的主歌，都是这样一问一答的结构。
+前句停在 G 上，旋律是一个长长的 D，像在问“然后呢？”；后句同样开头，第 7 小节旋律 D–B 走向导音，最后用 G7–C 回答，旋律落在主音 C 上。你会发现，许多儿歌、民歌和流行歌的主歌，都是这样一问一答的结构。
+
+再仔细比较两句的第 3、7 小节：前句第 3 小节还在主和弦上“兜圈子”，后句第 7 小节已经直接进入属七和弦，和声节奏没有变，但\textbf{后句比前句更早地朝终点冲刺}。这种“同样开头、不同结尾”的写法，正是平行乐段的魅力所在。
+
+\subsection*{乐句的伸展与衔接}
+
+真实的音乐里，乐句并不总是规规矩矩的 4 + 4：
+\begin{itemize}
+  \item \textbf{扩充}：在终止前插入一两个小节，或者用阻碍终止（第 3 章）推迟回家，乐句就从 4 小节变成 5、6 小节。
+  \item \textbf{重叠}：前一句的终止和弦同时就是后一句的开头，两句共用一个小节，音乐不会停顿。
+  \item \textbf{补充}：在 PAC 之后再加一两次 IV–I 或 V–I，像说完话后又补一句“就这样吧”。
+\end{itemize}
+所以，划分乐句时先找终止，再数小节；小节数“不整齐”往往正是作曲家有意为之。
 
 \section{模进：可以预料的移动}
 
@@ -49,7 +79,22 @@
 
 把第 2 章讲的“最强的根音运动”——下行五度——连续使用，就得到五度循环：
 
-\begin{ex}{例 7.2\quad 调内五度循环}
+\begin{score}{谱例 7.2\quad 调内五度循环（四声部）}
+\grandstaff{0}{}
+\startextract
+\SATBh{J}{e}{g}{j}{I}
+\SATBh{F}{f}{h}{j}{IV}\bar
+\SATBh{I}{d}{f}{i}{vii\dm}
+\SATBh{E}{e}{g}{i}{iii}\bar
+\SATBh{H}{c}{e}{h}{vi}
+\SATBh{K}{d}{f}{h}{ii}\bar
+\SATBh{G}{b}{d}{g}{V}
+\SATBh{J}{c}{e}{g}{I}
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 7.2\quad 调内五度循环}
 \begin{tabular}{lcccccccc}
 \toprule
 和弦 & C & F & Bdim & Em & Am & Dm & G & C \\
@@ -58,11 +103,21 @@
 \end{tabular}
 \end{ex}
 
-每个和弦的根音都比前一个低五度（或高四度）。只有 F\ra B 是减五度，这样整串和弦才能留在调内。因为每一步都像一次小小的“回家”，整串进行就像一级级走下楼梯，最后稳稳落地。许多爵士标准曲都以这种进行为骨架，例如《Fly Me to the Moon》的开头：Am7–Dm7–G7–Cmaj7–Fmaj7–Bm7\fl5–E7–Am7。
+每个和弦的根音都比前一个低五度（或高四度）。只有 F\ra B 是减五度，这样整串和弦才能留在调内。因为每一步都像一次小小的“回家”，整串进行就像一级级走下楼梯，最后稳稳落地。
+
+看谱例 7.2 的声部，模式比和弦表更清楚：
+\begin{itemize}
+  \item \textbf{低音}一上一下：C–F–B–E–A–D–G–C，下五度、上四度交替，保持在一个八度左右的范围里。
+  \item \textbf{女高音}两个和弦一组，一级级下行：C–C | B–B | A–A | G–G。每一组的第一个和弦保留共同音，第二个和弦再往下走一步。
+  \item \textbf{女低音、男高音}则走“上二度、下三度”的锯齿形，例如女低音 G–A–F–G–E–F–D–E。
+\end{itemize}
+同一个“两和弦单元”被整体往下移了三次——这就是模进。注意 vii\dm{} 在这里重复了根音 B：在模进中，各个和弦按同一模式移动，vii\dm{} 此时并不承担导音功能，所以这种重复是允许的。
+
+许多爵士标准曲都以这种进行为骨架，例如《Fly Me to the Moon》的开头：Am7–Dm7–G7–Cmaj7–Fmaj7–Bm7\fl5–E7–Am7。
 
 \subsection*{卡农进行}
 
-\begin{ex}{例 7.3\quad 卡农进行（C 大调）}
+\begin{ex}{表 7.3\quad 卡农进行（C 大调）}
 \begin{tabular}{lcccccccc}
 \toprule
 和弦 & C & G & Am & Em & F & C & F & G \\
@@ -73,10 +128,30 @@
 
 观察根音：C 下行四度到 G，再上行二度到 A；A 下行四度到 E，再上行二度到 F……这个“下四度、上二度”的模式反复出现，所以你能猜到下一步。
 
+如果把其中几个和弦换成转位，低音就会变成一条从 C 一路级进下行的音阶：
+
+\begin{score}{谱例 7.3\quad 低音级进下行的卡农进行}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBh{J}{e}{g}{j}{\rmfamily C}
+\KBh{I}{d}{g}{i}{\rmfamily G/B}\bar
+\KBh{H}{e}{h}{j}{\rmfamily Am}
+\KBh{G}{e}{g}{i}{\rmfamily Em/G}\bar
+\KBh{F}{f}{h}{j}{\rmfamily F}
+\KBh{E}{e}{g}{j}{\rmfamily C/E}\bar
+\KBh{F}{f}{h}{j}{\rmfamily F}
+\KBh{G}{d}{g}{i}{\rmfamily G}
+\finalbar
+\endextract
+\end{score}
+
+和弦完全没变，变的只是低音：C–B–A–G–F–E 一路下行，最后 F–G 上行回到属和弦。这就是帕赫贝尔《卡农》低音的骨架，也是无数流行歌前奏的写法。第 5 章说过“低音是第二条旋律”，卡农进行可以说是把这句话发挥到了极致。
+
 \begin{tryit}
 \begin{enumerate}
-  \item 在 G 大调弹出完整的调内五度循环。
-  \item 把卡农进行弹两遍，第二遍试着在每两个和弦之间加入转位，让低音变成级进下行（提示：C–G/B–Am–Em/G–F–C/E–F–G）。
+  \item 在 G 大调弹出完整的调内五度循环，照谱例 7.2 的方法安排声部。
+  \item 把卡农进行弹两遍，第一遍全部用原位，第二遍按谱例 7.3 用转位。比较两种低音线。
 \end{enumerate}
 \end{tryit}
 
@@ -84,7 +159,7 @@
 
 流行歌曲由几个段落组成，每个段落在和声上有不同的“任务”：
 
-\begin{ex}{表 7.1\quad 段落与和声}
+\begin{ex}{表 7.4\quad 段落与和声}
 \begin{tabular}{lp{9cm}}
 \toprule
 段落 & 常见和声特征 \\
@@ -116,6 +191,28 @@
 画规划图就像写文章前列提纲。有了它，你才知道每件乐器在哪里出场、哪里休息。
 \end{arrange}
 
+下面是一首流行歌改编给五人小乐队（人声、长笛、钢琴、电贝斯、鼓）的规划图示例。“—”表示休息：
+
+\begin{ex}{表 7.5\quad 编配规划图示例}
+\small\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccccccc}
+\toprule
+段落 & 前奏 & 主歌 1 & 预副歌 & 副歌 1 & 主歌 2 & 桥段 & 副歌 2 & 尾声 \\
+小节数 & 4 & 8 & 4 & 8 & 8 & 8 & 8 & 4 \\
+\midrule
+人声 & — & 旋律 & 旋律 & 旋律 & 旋律 & 旋律 & 旋律 & — \\
+长笛 & 旋律 & — & 长音 & 副旋律 & 副旋律 & — & 高八度副旋律 & 旋律 \\
+钢琴 & 分解和弦 & 柱式和弦 & 柱式和弦 & 节奏型 & 分解和弦 & 长音 & 节奏型 & 分解和弦 \\
+电贝斯 & — & 根音 & 根音 & 经过音 & 经过音 & — & 经过音 & 根音 \\
+鼓 & — & — & 军鼓渐强 & 全套 & 全套 & 只用镲 & 全套 & — \\
+\midrule
+力度 & \dyn{p} & \dyn{mp} & 渐强 & \dyn{f} & \dyn{mf} & \dyn{p} & \dyn{ff} & 渐弱 \\
+\bottomrule
+\end{tabular}
+\end{ex}
+
+请注意几个细节：主歌 1 没有鼓，到预副歌才用军鼓渐强“铺路”；桥段突然只剩人声、钢琴长音和镲，力度跌到 \dyn{p}，为最后一遍副歌留出爆发空间；长笛在主歌 1 和桥段休息，所以它在副歌 2 用高八度回来时格外醒目。\textbf{休息本身就是编配的一部分}。
+
 \begin{tryit}[：给一首歌画规划图]
 选一首熟悉的歌，边听边画出它的编配规划图：标出段落、乐器的进出和力度变化。你会发现，专业编曲者很少让所有乐器一直演奏。
 \end{tryit}
@@ -130,10 +227,10 @@
 
 \begin{summary}
 \begin{itemize}
-  \item 乐句由终止划分；平行乐段前句半终止、后句完全终止，像一问一答。
-  \item 模进是按固定音程反复移位，可预料性带来推动力。五度循环和卡农进行是最常见的两种。
+  \item 乐句由终止划分；平行乐段前句半终止、后句完全终止，像一问一答。乐句可以扩充、重叠和补充。
+  \item 模进是按固定音程反复移位，可预料性带来推动力。五度循环和卡农进行是最常见的两种；四声部模进中各声部按同一模式移动。
   \item 流行歌曲各段落在和声上分工不同：主歌简洁，预副歌制造期待，副歌是顶点，桥段提供对比。
-  \item 动笔之前先画编配规划图，避免所有乐器从头奏到尾。
+  \item 动笔之前先画编配规划图，避免所有乐器从头奏到尾；休息也是编配的一部分。
 \end{itemize}
 \end{summary}
 
@@ -149,9 +246,10 @@
 \textbf{提高}
 \begin{enumerate}[resume]
   \item 为第 2 题的和声骨架写一条旋律，并在前后句的结尾处检查旋律与终止是否配合。
+  \item 把谱例 7.1 的第 8 小节改成阻碍终止，再补两小节回到 PAC，写出扩充后的 10 小节和声骨架。
 \end{enumerate}
 
 \textbf{编配}
 \begin{enumerate}[resume]
-  \item 确定你期中项目的选曲，交一张编配规划图。
+  \item 确定你期中项目的选曲，仿照表 7.5 交一张编配规划图。
 \end{enumerate}

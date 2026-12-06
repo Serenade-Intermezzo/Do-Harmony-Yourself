@@ -5,7 +5,7 @@
   \item 用“主、属准备、属”三种功能描述和弦在乐句里的作用；
   \item 理解为什么共享音多的和弦可以互相替代；
   \item 判断根音运动的强弱，解释流行歌和古典音乐在这方面的差别；
-  \item 理解“和声节奏”；
+  \item 理解“和声节奏”，并能有意识地控制它；
   \item 读写 lead sheet，并用功能知识帮助扒谱。
 \end{itemize}
 \end{goals}
@@ -25,21 +25,36 @@
 \begin{itemize}
   \item \term{主功能}{tonic, T}：家。最稳定，可以作为开始，也可以作为结束。核心是 I。
   \item \term{属准备功能}{predominant, PD}：出门上路。离开了家，但还不算最远，它的任务是把音乐引向属功能。典型是 ii 和 IV。传统和声教材常把这一类称为\textbf{下属功能}（S）。
-  \item \term{属功能}{dominant, D}：离家最远、最想回去的时刻。张力最大，强烈地指向主和弦。典型是 V、V7 和 vii\dm。
+  \item \term{属功能}{dominant, D}：离家最远、最想回去的时刻。张力最大，强烈地指向主和弦。典型是 V、V\up{7} 和 vii\dm。
 \end{itemize}
 
 于是最典型的一句话是这样的：
 
-\begin{ex}{例 2.1\quad 最基本的和声句子}
+\begin{score}{谱例 2.1\quad 最基本的和声句子 T–PD–D–T}
+\grandstaff{0}{\meterfrac44}
+\startextract
+\SATBh[T]{J}{e}{g}{j}{I}
+\SATBh[PD]{K}{d}{f}{j}{ii\up{7}}\bar
+\SATBh[D]{G}{d}{f}{i}{V\up{7}}
+\SATBh[T]{J}{c}{e}{j}{I}
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 2.1\quad 谱例 2.1 的四个和弦}
 \begin{tabular}{lcccc}
 \toprule
 和弦 & C & Dm7 & G7 & C \\
-级数 & I & ii7 & V7 & I \\
+级数 & I & ii\up{7} & V\up{7} & I \\
 功能 & T & PD & D & T \\
 听感 & 稳定 & 准备 & 张力 & 回归 \\
 \bottomrule
 \end{tabular}
 \end{ex}
+
+请一边弹谱例 2.1，一边盯着女高音那一行：C–C–B–C。主和弦上的 C 先在 Dm7 里保持不动，这时它变成了和弦的七音，带上了一点“要走”的意味；到 G7 时它下行半音变成 B（导音），张力最大；最后 B 回到 C，旅程结束。\textbf{同一个音 C，在三个和弦里扮演了三个不同的角色}，这正是功能的含义。
+
+再看女低音：G–F–F–E。Dm7 的三音 F 保留到 G7 中成为七音，再下行到主和弦的三音 E。男高音 E–D–D–C 也是一样平稳。四个声部几乎都只走一步，可是“出发—最远—回家”的感觉非常清楚。
 
 开头那个实验现在可以解释了：G7 是属功能，离家最远，停在它上面就像旅程停在离家最远的地方；F 是属准备功能，停在它上面虽然也没回家，但紧张程度低得多。
 
@@ -47,7 +62,7 @@
 
 七个和弦怎样分到三种功能里？有一个很直观的办法：\textbf{看它们共享多少个音}。
 
-\begin{ex}{表 2.1\quad 共享两个音的和弦对}
+\begin{ex}{表 2.2\quad 共享两个音的和弦对}
 \begin{tabular}{llll}
 \toprule
 和弦 & 和弦 & 共享的音 & 结论 \\
@@ -60,16 +75,51 @@ G（G B D） & Bdim（B D F） & B、D & Bdim 与 G 同属属功能 \\
 \end{tabular}
 \end{ex}
 
-两个和弦共享两个音，听起来就像“亲戚”，可以在同一个位置上互换。这就是为什么 I–vi–IV–V 和 I–IV–V 听起来骨架相同：vi 只是延长了主功能的停留。
+两个和弦共享两个音，听起来就像“亲戚”，可以在同一个位置上互换。这就是为什么 I–vi–IV–V 和 I–IV–V 听起来骨架相同：vi 只是延长了主功能的停留。下面把两句放在一起比较：
+
+\begin{score}{谱例 2.2\quad 用 vi 延长主功能}
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBh[T]{J}{e}{g}{j}{I}
+\KBh[T]{H}{e}{h}{j}{vi}\bar
+\KBh[PD]{F}{f}{h}{j}{IV}
+\KBh[D]{G}{d}{g}{i}{V}\bar
+\KBw[T]{J}{e}{g}{j}{I}
+\finalbar
+\endextract
+\end{score}
+
+从 C 到 Am，右手只有 G 上行一步到 A，E 和 C 都不动；从 Am 到 F，又只有 E 上行到 F。和弦换了，可右手几乎原地不动，所以耳朵感到的是\textbf{颜色的渐变}，而不是“换了一个地方”。真正的“出发”发生在 IV，真正的“最远”发生在 V。功能记号 T–T–PD–D–T 把这一点写得清清楚楚。
+
+\begin{ex}{表 2.3\quad 大调七个三和弦的功能地图}
+\begin{tabular}{lccp{7cm}}
+\toprule
+级数 & 和弦 & 功能 & 说明 \\
+\midrule
+I & C & T & 家，最稳定 \\
+vi & Am & T & 与 I 共享两个音，常用来延长主功能；阻碍终止的目标 \\
+iii & Em & T / D & 功能模糊，常作连接（见下面的注） \\
+IV & F & PD & 离开家的第一步，柔和 \\
+ii & Dm & PD & 最常用的属准备，常以 ii\up{7}、ii\up{6} 出现 \\
+V & G & D & 张力中心，含导音 B \\
+vii\dm & Bdim & D & 与 V 共享 B、D，含三全音 B–F，常看作“省略根音的 V\up{7}” \\
+\bottomrule
+\end{tabular}
+\end{ex}
 
 \begin{note}[为什么 iii 比较特别]
 Em 和 C 共享 E、G，所以有主功能色彩；但它和 G 也共享 G、B，有时又像属功能的影子。因此 iii 的功能比较模糊，常被用作连接。功能是从上下文听出来的，不是查表查出来的。
+\end{note}
+
+\begin{note}[vii\dm{} 其实是“缺了根音的 V\up{7}”]
+把 G7（G–B–D–F）的根音 G 拿掉，剩下的 B–D–F 正是 Bdim。所以 vii\dm{} 带着 V\up{7} 最关键的两个音——导音 B 和七音 F（第 3 章会讲到它们组成的“弹簧”）——只是少了低音那股下行五度的推力。这就是为什么 vii\dm{} 属于属功能，却比 V 显得轻一些。
 \end{note}
 
 \begin{tryit}
 \begin{enumerate}
   \item 弹 C–F–G–C，再弹 C–Dm–G–C。两句的骨架是否相同？哪一句更“柔”？
   \item 弹 C–Am–F–G–C 和 C–Em–F–G–C。把 Am 换成 Em 后，你觉得哪一句更暗一些？
+  \item 把谱例 2.2 中的 Am 换成 Em（低音 E，右手 E–G–B），右手需要怎样移动？和原来比，哪一种更平滑？
 \end{enumerate}
 \end{tryit}
 
@@ -77,7 +127,20 @@ Em 和 C 共享 E、G，所以有主功能色彩；但它和 G 也共享 G、B�
 
 两个和弦相连时，它们根音之间的距离对听感影响很大。按方向感从强到弱，可以分三类。
 
-\begin{ex}{表 2.2\quad 三类常见的根音运动}
+\begin{score}{谱例 2.3\quad 三类根音运动：下行五度、下行三度、上行二度}
+\grandstaff{0}{}
+\startextract
+\KBw{G}{d}{g}{i}{G}
+\KBw{J}{e}{g}{j}{C}\bar
+\KBw{J}{e}{g}{j}{C}
+\KBw{H}{e}{h}{j}{Am}\bar
+\KBw{F}{f}{h}{j}{F}
+\KBw{G}{d}{g}{i}{G}
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 2.4\quad 三类常见的根音运动}
 \begin{tabular}{llll}
 \toprule
 根音运动 & 例子 & 共享音 & 听感 \\
@@ -89,15 +152,44 @@ Em 和 C 共享 E、G，所以有主功能色彩；但它和 G 也共享 G、B�
 \end{tabular}
 \end{ex}
 
+对照谱例 2.3 看右手：
+\begin{itemize}
+  \item \textbf{G\ra C}：G 保持不动，另外两个音各走一步（D\ra E、B\ra C）。一个音不动、两个音移动，既有联系又有变化，这正是“推进”的感觉。
+  \item \textbf{C\ra Am}：两个音不动，只有 G\ra A。变化很小，像换了一种光线。
+  \item \textbf{F\ra G}：三个音全都要动。为了不让它们和低音一起往上“平移”，右手全部往下走（F\ra D、A\ra G、C\ra B），和低音反方向。第 4 章会把这一招变成正式的写作规则。
+\end{itemize}
+
 为什么下行五度最强？最直接的原因是：属和弦 V 的根音下行五度就到了主音，这正是“回家”的那一步。我们的耳朵在大量音乐中习惯了这一步，于是任何下行五度都带上了一点“回家”的意味。第 7 章会看到，一连串的下行五度可以造成非常强的推进力。
 
 \subsection*{古典与流行的一个差别}
 
 反方向的运动，例如 V\ra IV（G\ra F），在古典和声中很少作为主干，因为它让属功能“退回”到属准备功能。可在摇滚、布鲁斯和许多流行歌里，V–IV–I 非常常见。这些风格本来就不追求强烈的属功能，它们要的是更松弛、更开放的感觉。所以，“规则”其实是\textbf{风格的习惯}：了解规则，才能有意识地选择遵守还是打破。
 
+\begin{note}[功能的“单行道”]
+古典风格里，功能大体沿着 T \ra PD \ra D \ra T 的方向流动，很少倒着走。你可以把它想成一条环形单行道：可以在同一站多停一会儿（T–T、PD–PD），也可以跳过一站（T–D–T），但不太会逆行（D–PD）。流行音乐则常常“逆行”，例如 I–V–vi–IV 中的 V\ra vi\ra IV。认识这条单行道，你才能听出别人在什么地方故意逆行。
+\end{note}
+
 \section{和声节奏：和弦换得多快}
 
 \term{和声节奏}{harmonic rhythm}指和弦变换的速度和位置。它和旋律的节奏是两回事：旋律可以一拍好几个音，和弦却可能一小节才换一次。
+
+下面同一条旋律配了两种和声：谱上方是\textbf{版本 A}（每小节一个和弦），谱下方是\textbf{版本 B}（第 2、3 小节加快到每两拍一个和弦）。
+
+\begin{score}{谱例 2.4\quad 同一旋律，两种和声节奏}
+\melody{0}{\meterfrac44}
+\startextract
+\Notes\cs{C}\rn{C}\qu{e}\qu{g}\en\Notes\hl{j}\en\bar
+\Notes\cs{Am}\rn{Am}\qu{h}\qu{g}\en\Notes\rn{Em}\hu{e}\en\bar
+\Notes\cs{F}\rn{F}\qu{f}\qu{h}\en\Notes\rn{G7}\qu{g}\qu{f}\en\bar
+\NOtes\cs{C}\rn{C}\wh{e}\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{itemize}
+  \item \textbf{版本 A} 平稳、宽松，适合抒情的主歌。第 3 小节的 G 在 F 和弦上是一个经过的非和弦音。
+  \item \textbf{版本 B} 在第 3 小节后半换成 G7，旋律的 G、F 都变成了和弦音，而 F 作为 G7 的七音，正好下行解决到第 4 小节的 E。和弦越换越快，句子就像加快了语速，冲向终点。
+\end{itemize}
 
 三条经验：
 \begin{enumerate}
@@ -122,8 +214,47 @@ Em 和 C 共享 E、G，所以有主功能色彩；但它和 G 也共享 G、B�
   \item \textbf{最后判断和弦性质。}根据低音和旋律，在调内和弦里找最合适的那一个。
 \end{enumerate}
 
-功能知识能大大缩小猜测范围：乐句结尾前的低音如果落在第五级上，十有八九是 V 或 V7；乐句开头和结尾通常是 I；在 V 之前出现的和弦，多半是 ii 或 IV。
+功能知识能大大缩小猜测范围：乐句结尾前的低音如果落在第五级上，十有八九是 V 或 V\up{7}；乐句开头和结尾通常是 I；在 V 之前出现的和弦，多半是 ii 或 IV。
 \end{arrange}
+
+下面是一份原创的 8 小节 lead sheet（G 大调）。先自己唱一唱、弹一弹，再读后面的分析。
+
+\begin{score}{谱例 2.5\quad 一份 lead sheet（G 大调）}
+\melody{1}{\meterfrac44}
+\startextract
+\Notes\cs{G}\ql{i}\ql{k}\ql{i}\qu{g}\en\bar
+\Notes\cs{Em}\hl{l}\en\Notes\ql{k}\ql{i}\en\bar
+\Notes\cs{C}\ql{j}\ql{l}\ql{k}\ql{j}\en\bar
+\NOtes\cs{D}\wh{h}\en
+\sysbreak
+\Notes\cs{G}\ql{i}\ql{k}\ql{i}\qu{g}\en\bar
+\Notes\cs{Em}\ql{l}\ql{n}\ql{m}\ql{l}\en\bar
+\Notes\cs{Am}\ql{j}\qu{h}\en\Notes\cs{D7}\qu{f}\qu{h}\en\bar
+\NOtes\cs{G}\wh{g}\en
+\finalbar
+\endextract
+\end{score}
+
+\textbf{第一步，找主音和调式}：调号一个升号，开头和结尾都是 G 和弦，最后一个旋律音是 G，主音是 G，大调。
+
+\textbf{第二步，标级数和功能}：
+\begin{center}
+\begin{tabular}{lcccccccc}
+\toprule
+小节 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 \\
+\midrule
+和弦 & G & Em & C & D & G & Em & Am – D7 & G \\
+级数 & I & vi & IV & V & I & vi & ii – V\up{7} & I \\
+功能 & T & T & PD & D & T & T & PD – D & T \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{第三步，找终止}：第 4 小节停在 D 和弦上，旋律是长音 A，像一个问句——这是半终止（第 3 章）。第 8 小节 D7–G，旋律从 F\sh{}（导音）经过 A 落到主音 G，是完满的终止。前后两句开头完全相同，结尾一问一答，第 7 章会把这种结构叫做“平行乐段”。
+
+\textbf{第四步，看旋律与和弦的关系}：第 3 小节的 D 夹在两个和弦音 E、C 之间，是经过音；第 6 小节的 F\sh{} 夹在 G 和 E 之间，也是经过音。第 7 小节后半，旋律 F\sh、A 都在 D7 里，而且 F\sh{} 是导音，直接为最后的 G 做准备。
+
+\textbf{第五步，注意和声节奏}：前六小节每小节一个和弦，第 7 小节突然变成每两拍一个，冲向结尾——这正是上一节讲的“句尾加速”。
 
 \begin{tryit}[：扒前 8 小节]
 选一首节奏不太快的歌，只扒主歌前 8 小节。先写低音，再写和弦记号，最后标上罗马数字和功能。你会发现，熟悉的“T–PD–D–T”在很多地方都藏着。
@@ -134,15 +265,16 @@ Em 和 C 共享 E、G，所以有主功能色彩；但它和 G 也共享 G、B�
   \item \textbf{把功能当成固定标签。}vi 并不总是主功能，iii 更是看上下文。先听，再标。
   \item \textbf{认为“违反规则”就是错。}V–IV–I 在古典写作里少见，在摇滚里却是标准语汇。判断对错要先看风格。
   \item \textbf{扒谱时先猜和弦。}应先抓低音和旋律这两条最清楚的线，和弦性质最后再定。
+  \item \textbf{看到旋律里有和弦外的音就换和弦。}谱例 2.4 版本 A 中的 G、谱例 2.5 中的 D 和 F\sh，都只是经过音，不需要为它们单独配和弦。
 \end{itemize}
 \end{pitfall}
 
 \begin{summary}
 \begin{itemize}
   \item 三种功能：主（家）、属准备（出发）、属（最远、最想回家）。最典型的句子是 T–PD–D–T。
-  \item 共享两个音的和弦常可互相替代：vi 近似 I，ii 近似 IV，vii\dm{} 近似 V。
-  \item 下行五度的根音运动方向感最强；下行三度平滑；上行二度色彩变化大。
-  \item 和声节奏影响音乐的能量和呼吸。
+  \item 共享两个音的和弦常可互相替代：vi 近似 I，ii 近似 IV，vii\dm{} 近似 V（它是缺根音的 V\up{7}）。
+  \item 下行五度的根音运动方向感最强；下行三度平滑；上行二度色彩变化大，上方声部宜与低音反向。
+  \item 和声节奏影响音乐的能量和呼吸，句尾常加速。
   \item 改编从 lead sheet 开始；扒谱时先听低音，再记旋律，最后定和弦。
 \end{itemize}
 \end{summary}
@@ -160,6 +292,7 @@ Em 和 C 共享 E、G，所以有主功能色彩；但它和 G 也共享 G、B�
 \begin{enumerate}[resume]
   \item C–Am–F–Dm–G–C 中，相邻和弦的根音运动分别属于哪一类？
   \item 解释为什么 C–G–F–C 在古典音乐中较少见，却在摇滚中很常见。
+  \item 为谱例 2.5 重新配一个版本：保持第 4、8 小节的和弦不变，把第 2、6 小节的 Em 换成别的和弦，并说明你的选择是否改变了功能。
 \end{enumerate}
 
 \textbf{编配}

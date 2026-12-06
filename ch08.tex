@@ -3,7 +3,7 @@
 \begin{goals}
 \begin{itemize}
   \item 理解和声小调和旋律小调是怎样“被需要”而产生的；
-  \item 写出小调的调内和弦和典型进行；
+  \item 写出小调的调内和弦和典型进行，避开小调特有的声部陷阱；
   \item 区分古典小调与流行“自然小调”的不同习惯；
   \item 掌握移调乐器的记谱方法和分谱的基本规范。
 \end{itemize}
@@ -13,17 +13,47 @@
 请在 A 小调里弹 Am–Dm–Em–Am，再弹 Am–Dm–E–Am。只差一个音（G 和 G\sh），第二句的结尾却有力得多。这个升号是从哪里来的？它为什么这么重要？
 \end{question}
 
+\begin{score}{谱例 8.1\quad i–iv–v–i（左）与 i–iv–V–i（右）}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\SATBh{H}{a}{e}{j}{i}
+\SATBh{K}{a}{f}{k}{iv}\bar
+\SATBh{L}{N}{e}{i}{v}
+\SATBh{H}{a}{e}{j}{i}\bar%|
+\SATBh{H}{a}{e}{j}{i}
+\SATBh{K}{a}{f}{k}{iv}\bar
+\SATBh{L}{^N}{e}{i}{V}
+\SATBh{H}{a}{e}{j}{i}
+\finalbar
+\endextract
+\end{score}
+
+两句只有男高音的一个音不同：左边是 G–A，全音；右边是 G\sh–A，半音。就是这半个音，让右边的 E 和弦有了“导音”，也让最后的 Am 真正“落了地”。
+
 \section{一个升号引出的故事}
 
 A \term{自然小调}{natural minor}是 A B C D E F G，和 C 大调用的是同一组音。在它的第五级上搭三和弦，得到 E–G–B，一个小三和弦 Em。
 
 问题来了：第 3 章说过，V–I 的力量很大一部分来自\textbf{导音}——比主音低半音、强烈想上行的那个音。可是在 A 自然小调里，G 和 A 相差全音，没有导音，Em\ra Am 听起来软绵绵的。
 
-于是作曲家把 G 升高成 G\sh。这样第五级和弦变成 E–G\sh–B，一个大三和弦；加上七音就是 E7，与大调的 V7 一样有力。这种升高了第七级的小调，叫\term{和声小调}{harmonic minor}。
+于是作曲家把 G 升高成 G\sh。这样第五级和弦变成 E–G\sh–B，一个大三和弦；加上七音就是 E7，与大调的 V\up{7} 一样有力。这种升高了第七级的小调，叫\term{和声小调}{harmonic minor}。
 
 可是新问题又出现了：F 到 G\sh{} 是一个\textbf{增二度}，在旋律里唱起来很别扭。于是旋律上行时，再把 F 也升高成 F\sh，得到 A B C D E F\sh{} G\sh，叫\term{旋律小调}{melodic minor}（下行时常常恢复为自然小调）。
 
-所以三种小调并不是三种不同的“调”，而是\textbf{同一个小调在不同需要下使用的三套音}。实际作品中，它们常常混在一起。
+\begin{score}{谱例 8.2\quad A 小调的三种音阶}
+\melody{0}{}
+\startextract
+\NOtes\rn{自然}\wh{h}\en\NOtes\wh{i}\wh{j}\wh{k}\wh{l}\wh{m}\wh{n}\wh{o}\en\bar
+\NOtes\rn{和声}\wh{h}\en\NOtes\wh{i}\wh{j}\wh{k}\wh{l}\en\NOtes\rn{增二度}\wh{m}\en\NOtes\wh{^n}\wh{o}\en
+\sysbreak
+\NOtes\rn{旋律（上行）}\wh{h}\en\NOtes\wh{i}\wh{j}\wh{k}\wh{l}\wh{^m}\wh{^n}\wh{o}\en\bar
+\NOtes\rn{（下行）}\wh{o}\en\NOtes\wh{=n}\wh{=m}\wh{l}\wh{k}\wh{j}\wh{i}\wh{h}\en
+\finalbar
+\endextract
+\end{score}
+
+所以三种小调并不是三种不同的“调”，而是\textbf{同一个小调在不同需要下使用的三套音}：和弦需要导音，就用和声小调；旋律需要顺口，就用旋律小调；没有特别需要时，自然小调就够了。实际作品中，它们常常混在一起。
 
 \section{小调的调内和弦}
 
@@ -33,10 +63,11 @@ A \term{自然小调}{natural minor}是 A B C D E F G，和 C 大调用的是同
 级数 & 和弦 & 组成音 & 说明 \\
 \midrule
 i & Am & A C E & 主和弦 \\
-ii\hd7 & Bm7\fl5 & B D F A & 半减七和弦，常作属准备 \\
+ii\dm{} / ii\hd7 & Bdim / Bm7\fl5 & B D F (A) & 减三和弦或半减七和弦，常作属准备，多用第一转位 \\
 III & C & C E G & 关系大调的主和弦 \\
 iv & Dm & D F A & 小下属，属准备 \\
-V7 & E7 & E G\sh{} B D & 用了导音 G\sh，强属功能 \\
+v & Em & E G B & 自然小调的第五级，无导音，流行音乐常用 \\
+V / V\up{7} & E / E7 & E G\sh{} B (D) & 用了导音 G\sh，强属功能 \\
 VI & F & F A C & 阻碍终止的目标 \\
 VII & G & G B D & 自然小调的第七级，无导音 \\
 vii\dm7 & G\sh dim7 & G\sh{} B D F & 减七和弦，也是属功能 \\
@@ -44,7 +75,7 @@ vii\dm7 & G\sh dim7 & G\sh{} B D F & 减七和弦，也是属功能 \\
 \end{tabular}
 \end{ex}
 
-注意：在小调里，大小写同样表示和弦性质，所以 i、iv 是小写，III、VI、VII 是大写。
+注意：在小调里，大小写同样表示和弦性质，所以 i、iv、v 是小写，III、VI、VII 是大写；用了导音的属和弦写作大写的 V，没用导音的写作小写的 v。第二级是减三和弦，写作 ii\dm，不能写成 ii 或 II。
 
 \section{小调的典型进行}
 
@@ -53,15 +84,44 @@ vii\dm7 & G\sh dim7 & G\sh{} B D F & 减七和弦，也是属功能 \\
 \toprule
 进行 & 和弦 & 说明 \\
 \midrule
-ii\hd7–V7–i & Bm7\fl5–E7–Am & 最典型的小调终止 \\
+ii\hd7–V\up{7}–i & Bm7\fl5–E7–Am & 最典型的小调终止 \\
 i–iv–V–i & Am–Dm–E–Am & 古典的基本句子 \\
-V7–VI & E7–F & 小调的阻碍终止，比大调更有戏剧性 \\
+V\up{7}–VI & E7–F & 小调的阻碍终止，比大调更有戏剧性 \\
 i–VII–VI–V & Am–G–F–E & 安达卢西亚进行，低音一步步下行，带西班牙风味 \\
 i–VI–III–VII & Am–F–C–G & 流行歌常用的小调循环，没有导音 \\
-结尾 V–I（大） & E7–A & 皮卡第三度：小调作品以大三和弦结束 \\
+结尾 V\up{7}–I（大三和弦） & E7–A & 皮卡第三度：小调作品以大三和弦结束 \\
 \bottomrule
 \end{tabular}
 \end{ex}
+
+\begin{score}{谱例 8.3\quad ii\hd7–V\up{7}–i（左）与安达卢西亚进行（右）}
+\let\colsp\NOtes
+\grandstaff{0}{}
+\startextract
+\SATBh{I}{d}{f}{h}{ii\hd7}
+\SATBh{L}{d}{e}{^g}{V\up{7}}\bar
+\SATBw{H}{c}{e}{h}{i}\bar%|
+\SATBh{H}{c}{e}{h}{i}
+\SATBh{G}{d}{g}{i}{VII}\bar
+\SATBh{F}{a}{h}{j}{VI}
+\SATBh{E}{b}{^g}{l}{V}
+\finalbar
+\endextract
+\end{score}
+
+\textbf{左边的 ii\hd7–V\up{7}–i}：Bm7\fl5 的 D 在男高音中保留下来，成为 E7 的七音，再下行到 C；F\ra E、A\ra G\sh\ra A 都只走半音。半减七和弦里的 F 和 A 恰好分别是小调的“降六级”和主音，它们向属和弦“滑落”的半音线，正是小调终止那种深沉、叹息般的味道。
+
+\textbf{右边的安达卢西亚进行}：低音 A–G–F–E 一路下行，非常容易和上方声部形成平行五度、八度（试着让所有声部都往下走，你马上就会撞上）。这里的解决办法是\textbf{上方三声部基本都与低音反向}：女高音 A–B–C–E 一路上行，与下行的低音拉开成一个越来越宽的“扇面”。
+
+\subsection*{小调里的声部陷阱：增二度}
+
+和声小调的 F 和 G\sh{} 之间是增二度，不只旋律里难唱，在四声部里也是陷阱。最常见的地方就是 VI\ra V（F\ra E）：如果哪个上方声部从 F 直接走到 G\sh，就出现了增二度。谱例 8.3 右边的写法值得仔细看：
+\begin{itemize}
+  \item VI 和弦\textbf{重复三音 A}（男高音 A3、女低音 A4），而不是重复根音 F；
+  \item 两个 A 一个下行到 G\sh、一个上行到 B，C 则上跳到 E；
+  \item 没有任何声部唱 F\ra G\sh，增二度被完全避开，也没有平行五八度。
+\end{itemize}
+“小调 VI–V 重复 VI 的三音”是古典和声里一条非常实用的经验，记住它可以省去很多麻烦。
 
 \subsection*{古典与流行的不同}
 
@@ -70,7 +130,7 @@ i–VI–III–VII & Am–F–C–G & 流行歌常用的小调循环，没有导
 \begin{tryit}
 \begin{enumerate}
   \item 弹安达卢西亚进行 Am–G–F–E，注意最后的 E 是大三和弦（含 G\sh）。然后把 E 换成 Em，西班牙风味还在吗？
-  \item 写出 D 小调的 ii\hd7–V7–i。
+  \item 写出 D 小调的 ii\hd7–V\up{7}–i。
   \item 弹一首小调乐曲的结尾，把最后的主和弦换成大三和弦，体会皮卡第三度的“一缕阳光”。
 \end{enumerate}
 \end{tryit}
@@ -96,6 +156,8 @@ F 调圆号 & 谱面比实际音高纯五度 & 实际音 C，谱面写 G \\
 
 \textbf{一个记法}：乐器名字里的调名，就是它谱面上的 C 实际发出的音。降 B 调单簧管谱面上的 C 实际响的是 B\fl，所以要让它发出 C，谱面就要写高一个全音的 D。
 
+\textbf{调号也要一起移}：实际音是 C 大调（无升降号），降 B 调乐器的谱面就要写成 D 大调（两个升号），降 E 调乐器写成 A 大调（三个升号），F 调圆号写成 G 大调（一个升号）。
+
 \textbf{音域}：每件乐器都有“极限音域”和“舒适音域”。给业余演奏者写谱，尽量只用舒适音域（附录中有速查表）。
 
 \textbf{分谱规范}：
@@ -109,10 +171,33 @@ F 调圆号 & 谱面比实际音高纯五度 & 实际音 C，谱面写 G \\
 MuseScore 可以自动生成移调分谱，但你仍然要会自己检查：软件不会告诉你某个音是否超出了舒适音域。
 \end{arrange}
 
+下面是同一条旋律在四种谱面上的样子。最上一行是实际音，下面三行是三种移调乐器的谱面——它们看起来各不相同，演奏出来却是完全相同的音高：
+
+\begin{score}{谱例 8.4\quad 同一旋律的实际音与三种移调谱面}
+\instrumentnumber{4}
+\setname1{F 调圆号}\setname2{降 E 中音萨克斯}\setname3{降 B 单簧管}\setname4{实际音}
+\setclef1{\treble}\setclef2{\treble}\setclef3{\treble}\setclef4{\treble}
+\setsign1{1}\setsign2{3}\setsign3{2}\setsign4{0}
+\generalmeter{\meterfrac44}
+\parindent 7.2em
+\startextract
+\Notes\ql{i}&\ql{j}&\qu{f}&\qu{e}\en
+\Notes\ql{k}&\ql{l}&\qu{h}&\qu{g}\en
+\Notes\ql{n}&\ql{o}&\ql{k}&\ql{j}\en
+\Notes\ql{m}&\ql{n}&\ql{j}&\ql{i}\en\bar
+\NOtes\wh{n}&\wh{o}&\wh{k}&\wh{j}\en
+\finalbar
+\endextract
+\end{score}
+
+对照着读一遍：实际音 E–G–C–B–C；单簧管谱面高大二度，写成 F\sh–A–D–C\sh–D；中音萨克斯谱面高大六度，写成 C\sh–E–A–G\sh–A；圆号谱面高纯五度，写成 B–D–G–F\sh–G。各行的升号都来自调号，不必在音符前另写。
+
 \begin{pitfall}
 \begin{itemize}
   \item \textbf{小调的 V 忘了升导音。}古典风格中，A 小调的 V 应是 E 或 E7，而不是 Em。
-  \item \textbf{把旋律小调的升六级用在和弦里乱用。}F\sh{} 主要出现在旋律上行时，和弦中较少使用。
+  \item \textbf{在和弦里乱用旋律小调的升六级。}F\sh{} 主要出现在旋律上行时，和弦中较少使用。
+  \item \textbf{声部里出现增二度。}小调 VI\ra V 时不要让任何声部从 F 走到 G\sh，可以重复 VI 的三音来避开。
+  \item \textbf{小调第二级写成小写 ii。}A 小调的第二级是减三和弦 Bdim，应写 ii\dm，加七音是 ii\hd7。
   \item \textbf{移调方向搞反。}降 B 调乐器的谱面比实际音“高”，不是“低”。
 \end{itemize}
 \end{pitfall}
@@ -120,8 +205,9 @@ MuseScore 可以自动生成移调分谱，但你仍然要会自己检查：软�
 \begin{summary}
 \begin{itemize}
   \item 为了得到导音，小调升高第七级，产生和声小调；为了避开增二度，旋律上行时再升高第六级，产生旋律小调。
-  \item 小调最典型的终止是 ii\hd7–V7–i；流行音乐常故意不用导音。
-  \item 移调乐器的谱面与实际音不同，降 B 调乐器谱面高大二度，降 E 调中音萨克斯高大六度，F 调圆号高纯五度。
+  \item 小调最典型的终止是 ii\hd7–V\up{7}–i；流行音乐常故意不用导音。
+  \item 小调的四声部要避开增二度；VI\ra V 常重复 VI 的三音；下行低音的安达卢西亚进行，上方声部宜反向。
+  \item 移调乐器的谱面与实际音不同，降 B 调乐器谱面高大二度，降 E 调中音萨克斯高大六度，F 调圆号高纯五度；调号也要一起移。
   \item 分谱要有排练记号、多小节休止、提示音和换气位置。
 \end{itemize}
 \end{summary}
@@ -131,13 +217,14 @@ MuseScore 可以自动生成移调分谱，但你仍然要会自己检查：软�
 
 \textbf{基础}
 \begin{enumerate}
-  \item 写出 E 小调的 i、iv、V7、VI、vii\dm7。
+  \item 写出 E 小调的 i、iv、V\up{7}、VI、vii\dm7。
   \item 实际音旋律 C–D–E–F–G 写给降 B 调单簧管，谱面应写什么？写给 F 调圆号呢？
 \end{enumerate}
 
 \textbf{提高}
 \begin{enumerate}[resume]
   \item 用同一条 4 小节小调旋律，分别配“古典式”（有导音）与“流行式”（无导音）的和声，描述两者听感的差异。
+  \item 在 D 小调写出四声部的 i–VI–V–i，检查有没有增二度和平行五八度。
 \end{enumerate}
 
 \textbf{编配}

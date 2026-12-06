@@ -85,7 +85,7 @@ cd Do-Harmony-Yourself
 xelatex main.tex && xelatex main.tex
 ```
 
-> **提示**：需要完整版 TeX Live、MacTeX 或 MiKTeX（需包含 `ctex`、`tcolorbox`、`booktabs`、`hyperref` 等宏包）。字体由 `ctex` 根据操作系统自动匹配；若需手动指定，可在 `main.tex` 的 `\documentclass` 选项中加入 `fontset=windows`、`fontset=mac` 或 `fontset=fandol`。
+> **提示**：需要完整版 TeX Live、MacTeX 或 MiKTeX（需包含 `ctex`、`tcolorbox`、`booktabs`、`hyperref`、`musixtex` 等宏包；Debian/Ubuntu 上精简安装时请加装 `texlive-music`）。书中的五线谱谱例由 **MusiXTeX** 排版，采用单行谱例（`\startextract`），**单遍 XeLaTeX 即可正确排出，无需运行 `musixflx`**，Overleaf 上同样可以直接编译。字体由 `ctex` 根据操作系统自动匹配；若需手动指定，可在 `main.tex` 的 `\documentclass` 选项中加入 `fontset=windows`、`fontset=mac` 或 `fontset=fandol`。
 
 ### 在 Overleaf 上编译
 
@@ -118,11 +118,40 @@ Do-Harmony-Yourself/
 | 类别 | 命令 / 环境 | 效果说明 | 示例 |
 | :--- | :--- | :--- | :--- |
 | **升降还原** | `\sh` / `\fl` / `\na` | 升号 $\sharp$ / 降号 $\flat$ / 还原号 $\natural$ | `F\sh`, `B\fl`, `Cm7\fl5` |
-| **特殊和弦** | `\dm` / `\hd` | 减和弦 ° / 半减七 ø | `vii\dm`, `ii\hd7` |
-| **数字低音** | `\fig{上}{下}` / `\up{上}` | 转位和弦上下标 | `V\fig{6}{5}`, `I\up{6}` |
-| **箭头与术语** | `\ra` / `\term{中}{英}` | 走向箭头 $\rightarrow$ / 术语首次出现 | `V7 \ra I`, `\term{属七和弦}{dominant seventh}` |
+| **特殊和弦** | `\dm` / `\hd` | 减和弦 ° / 半减七 ø；紧跟 `7` 时与 7 一起上标 | `vii\dm`, `vii\dm7`, `ii\hd7` |
+| **级数上标** | `\up{上}` | 罗马数字右上角的七和弦或转位数字（**级数后的数字一律上标**，和弦记号如 `G7` 则保持基线） | `V\up{7}`, `I\up{maj7}`, `I\up{6}`, `V\up{7}/ii` |
+| **数字低音** | `\fig{上}{下}` | 转位和弦上下标 | `V\fig{6}{5}`, `I\fig{6}{4}` |
+| **箭头与术语** | `\ra` / `\term{中}{英}` | 走向箭头（两侧自动留等宽细空） / 术语首次出现 | `V\up{7}\ra I`, `\term{属七和弦}{dominant seventh}` |
+| **力度** | `\dyn{}` | 粗斜体力度记号 | `\dyn{mp}` |
 | **栏目盒子** | `goals` / `question` / `tryit` / `arrange` / `pitfall` / `summary` / `note` | 对应不同配色的 `tcolorbox` 模块 | `\begin{tryit} ... \end{tryit}` |
-| **谱例表格** | `\begin{ex}{题注} ... \end{ex}` | 居中且不跨页断行的谱例块 | `\begin{ex}{例 2.1：卡农进行} ... \end{ex}` |
+| **表格** | `\begin{ex}{题注} ... \end{ex}` | 居中且不跨页断行的表格块 | `\begin{ex}{表 2.1\quad 卡农进行} ... \end{ex}` |
+| **五线谱谱例** | `\begin{score}{题注} ... \end{score}` | 居中的 MusiXTeX 谱例（内部是 `music` 环境） | 见下方示例 |
+| **谱表设置** | `\grandstaff{调号}{拍号}` / `\melody` / `\bassline` | 大谱表 / 单行高音谱表 / 单行低音谱表；调号正数为升号数、负数为降号数 | `\grandstaff{-3}{\meterfrac44}` |
+| **四声部和弦** | `\SATBw` `\SATBh` `\SATBhp` `\SATBq` | 按“低音、男高音、女低音、女高音、级数”填写；可选参数是第二行标签 | `\SATBh[PD]{K}{d}{f}{j}{ii\up{7}}` |
+| **键盘式和弦** | `\KBw` `\KBh` `\KBq` | 左手一个低音 + 右手三个音 | `\KBh{G}{f}{g}{i}{V\up{7}}` |
+| **谱上/谱下文字** | `\cs{}` / `\rn{}` / `\rnb{}` | 和弦记号 / 级数（第一行）/ 第二行标签 | `\cs{B\tfl m7}` |
+| **谱内升降号** | `\tsh` / `\tfl` / `\tna` | 谱例内部的文字版升降号（谱内 `\sh` `\fl` `\na` 属于 MusiXTeX，用于给音符加升降号） | `\rn{\tfl VII}` |
+| **换行** | `\sysbreak` | 长谱例分行 | |
+
+#### 五线谱谱例怎么写
+
+```latex
+\begin{score}{谱例 4.5\quad 四声部 I–IV–V–I}
+\let\colsp\NOtes            % 可选：标签较长时加宽列距
+\grandstaff{0}{\meterfrac44}
+\startextract
+\SATBh{J}{N}{e}{j}{I}       % 低音 C3、男高音 G3、女低音 E4、女高音 C5
+\SATBh{F}{a}{f}{j}{IV}\bar
+\SATBh{G}{N}{d}{i}{V}
+\SATBh{J}{N}{e}{j}{I}
+\finalbar
+\endextract
+\end{score}
+```
+
+音高字母（MusiXTeX 绝对音高）：`C D E F G H I` = C2–B2，`J K L M N a b` = C3–B3，`c d e f g h i` = C4–B4，`j k l m n o p` = C5–B5；在字母前加 `^` `_` `=` 表示升、降、还原（`>` `<` 为重升、重降）。**不要**在字母前加 `'` 或 `` ` ``（它们会移八度）。在宏定义里换谱表要写 `\nextstaff`，不能直接写 `|`。完整说明见 `main.tex` 中的注释。
+
+**提交谱例前请务必编译并目视检查渲染结果**：核对每个音高、升降号是否叠在一起、谱下标签是否互相重叠，以及四声部有无平行五八度。
 
 ### 🔀 协作流程建议
 

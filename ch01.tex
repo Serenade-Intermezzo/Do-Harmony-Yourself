@@ -2,8 +2,8 @@
 
 \begin{goals}
 \begin{itemize}
-  \item 快速写出任意大调中的七个三和弦和七个七和弦；
-  \item 用罗马数字表示和弦，并理解这样做的好处；
+  \item 快速写出任意大调中的七个三和弦和七个七和弦，并能在五线谱上认出它们；
+  \item 用罗马数字表示和弦，理解大小写和上标数字的含义；
   \item 说清楚“和弦”与“和声”的区别；
   \item （选读）从声音的物理性质理解为什么有些音放在一起好听；
   \item 把任何一段合奏拆成旋律、低音、和声填充、节奏四种角色。
@@ -20,9 +20,22 @@
 
 和弦最常见的搭法是“隔一个音取一个音”，也就是\term{三度叠置}{stacking thirds}。从 C 开始，跳过 D 取 E，跳过 F 取 G，就得到 C–E–G。最下面的音叫\term{根音}{root}，往上依次是\term{三音}{third}、\term{五音}{fifth}。再往上叠一个三度，就得到\term{七音}{seventh}。
 
+在五线谱上，三度叠置有一个一眼就能认出的样子：\textbf{音符全部在线上，或者全部在间里}，像一串糖葫芦。看到这种“糖葫芦”，你就知道它是原位的三和弦或七和弦。
+
 三个音之间的距离不同，和弦的“性格”就不同。请把下面每一个都弹一遍，用一个形容词记下你的感受。
 
-\begin{ex}{表 1.1\quad 四种三和弦（以 C 为根音）}
+\begin{score}{谱例 1.1\quad 四种三和弦（以 C 为根音）}
+\melody{0}{}
+\startextract
+\NOTes\cs{C}\rn{大三}\zw{c}\zw{e}\wh{g}\en\bar
+\NOTes\cs{Cm}\rn{小三}\zw{c}\zw{_e}\wh{g}\en\bar
+\NOTes\cs{Cdim}\rn{减三}\fl{g}\loffset{0.9}{\fl{e}}\zw{c}\zw{e}\wh{g}\en\bar
+\NOTes\cs{Caug}\rn{增三}\zw{c}\zw{e}\wh{^g}\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 1.1\quad 四种三和弦的结构}
 \begin{tabular}{llll}
 \toprule
 名称 & 组成音 & 结构（从根音往上） & 常见感受 \\
@@ -35,7 +48,29 @@
 \end{tabular}
 \end{ex}
 
-\begin{ex}{表 1.2\quad 五种常用七和弦（以 C 为根音）}
+仔细比较这四个和弦，会发现一些有意思的细节：
+
+\begin{itemize}
+  \item 大三和弦与小三和弦的外框都是\textbf{纯五度}（C–G），区别只在中间那个音：E 还是 E\fl。只移动一个半音，明暗就翻转了。这说明\textbf{三音是和弦性格的开关}，第 13 章讲爵士配置时还会用到这一点。
+  \item 减三和弦的外框缩成了\textbf{减五度}（C–G\fl），这是一个三全音，第 3 章会看到它正是“紧张感”的来源。
+  \item 增三和弦的外框撑成了\textbf{增五度}（C–G\sh）。它由两个大三度组成，把八度平均分成三份，没有哪个音显得特别像根音，所以听起来“飘”着落不了地。
+\end{itemize}
+
+再往上叠一个三度，就得到七和弦。七和弦的名字由“三和弦的性质 + 七度的大小”两部分组成：
+
+\begin{score}{谱例 1.2\quad 五种常用七和弦（以 C 为根音）}
+\melody{0}{}
+\startextract
+\NOTes\cs{Cmaj7}\rn{大七}\zw{c}\zw{e}\zw{g}\wh{i}\en\bar
+\NOTes\cs{C7}\rn{属七}\zw{c}\zw{e}\zw{g}\wh{_i}\en\bar
+\NOTes\cs{Cm7}\rn{小七}\fl{i}\loffset{0.9}{\fl{e}}\zw{c}\zw{e}\zw{g}\wh{i}\en\bar
+\NOTes\hsk\cs{Cm7\tfl5}\rn{半减七}\fl{i}\loffset{0.9}{\fl{g}}\loffset{1.8}{\fl{e}}\zw{c}\zw{e}\zw{g}\wh{i}\en\bar
+\NOTes\hsk\cs{Cdim7}\rn{减七}\dfl{i}\loffset{1.1}{\fl{g}}\loffset{2}{\fl{e}}\zw{c}\zw{e}\zw{g}\wh{i}\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 1.2\quad 五种常用七和弦的结构}
 \begin{tabular}{llll}
 \toprule
 名称 & 记号 & 组成音 & 构成 \\
@@ -49,7 +84,13 @@
 \end{tabular}
 \end{ex}
 
+注意减七和弦最上面的音写成 B\fl\fl（重降 B），而不是 A。虽然在钢琴上是同一个键，但“三度叠置”要求它写在 B 的位置上，写成 A 就变成六度了。\textbf{拼写反映的是音与音之间的关系}，这个道理在第 12、15 章还会反复出现。
+
 注意“属七和弦”这个名字：它的写法是 C7，看上去最简单，其实它的大三度和小七度之间藏着一种特别的紧张感，第 3 章会专门讨论它。
+
+\begin{note}[一个记号细节]
+在和弦记号里，“7”单独出现时总是指\textbf{小七度}（C7、Cm7），只有写明“maj7”才是大七度。这是爵士乐手几十年来的习惯，初学者最容易在这里出错：C7 不是“C 大七和弦”。
+\end{note}
 
 \section{调里的七个和弦}
 
@@ -67,7 +108,37 @@
   \item 在 B 上：B–D–F，B 到 D 是小三度，D 到 F 也是小三度，所以是减三和弦。
 \end{itemize}
 
-把结果排成一行，就得到所有大调都适用的规律：
+把结果写在五线谱上，就是一排整整齐齐的“糖葫芦”：
+
+\begin{score}{谱例 1.3\quad C 大调的七个调内三和弦}
+\melody{0}{}
+\startextract
+\NOTes\cs{C}\rn{I}\zw{c}\zw{e}\wh{g}\en
+\NOTes\cs{Dm}\rn{ii}\zw{d}\zw{f}\wh{h}\en
+\NOTes\cs{Em}\rn{iii}\zw{e}\zw{g}\wh{i}\en
+\NOTes\cs{F}\rn{IV}\zw{f}\zw{h}\wh{j}\en
+\NOTes\cs{G}\rn{V}\zw{g}\zw{i}\wh{k}\en
+\NOTes\cs{Am}\rn{vi}\zw{h}\zw{j}\wh{l}\en
+\NOTes\cs{Bdim}\rn{vii\dm}\zw{i}\zw{k}\wh{m}\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{score}{谱例 1.4\quad C 大调的七个调内七和弦}
+\melody{0}{}
+\startextract
+\NOTEs\cs{Cmaj7}\rn{I\up{maj7}}\zw{c}\zw{e}\zw{g}\wh{i}\en
+\NOTEs\cs{Dm7}\rn{ii\up{7}}\zw{d}\zw{f}\zw{h}\wh{j}\en
+\NOTEs\cs{Em7}\rn{iii\up{7}}\zw{e}\zw{g}\zw{i}\wh{k}\en
+\NOTEs\cs{Fmaj7}\rn{IV\up{maj7}}\zw{f}\zw{h}\zw{j}\wh{l}\en
+\NOTEs\cs{G7}\rn{V\up{7}}\zw{g}\zw{i}\zw{k}\wh{m}\en
+\NOTEs\cs{Am7}\rn{vi\up{7}}\zw{h}\zw{j}\zw{l}\wh{n}\en
+\NOTEs\cs{Bm7\tfl5}\rn{vii\hd7}\zw{i}\zw{k}\zw{m}\wh{o}\en
+\finalbar
+\endextract
+\end{score}
+
+把结果排成一张表，就得到所有大调都适用的规律：
 
 \begin{ex}{表 1.3\quad C 大调的调内和弦}
 \begin{tabular}{cccccccc}
@@ -76,21 +147,34 @@
 \midrule
 三和弦 & C & Dm & Em & F & G & Am & Bdim \\
 性质 & 大 & 小 & 小 & 大 & 大 & 小 & 减 \\
+\midrule
+七和弦级数 & I\up{maj7} & ii\up{7} & iii\up{7} & IV\up{maj7} & V\up{7} & vi\up{7} & vii\hd7 \\
 七和弦 & Cmaj7 & Dm7 & Em7 & Fmaj7 & G7 & Am7 & Bm7\fl5 \\
 性质 & 大七 & 小七 & 小七 & 大七 & 属七 & 小七 & 半减七 \\
 \bottomrule
 \end{tabular}
 \end{ex}
 
-请记住两句口诀：三和弦是“\textbf{大小小大大小减}”，七和弦是“\textbf{大七、小七、小七、大七、属七、小七、半减七}”。为什么值得背？因为大调音阶内部的全音、半音排列在每个调里都一样，所以这个规律在每个大调里都一样。知道了 G 大调的音阶是 G A B C D E F\sh，你马上就能写出它的七个和弦：G、Am、Bm、C、D、Em、F\sh dim。
+请记住两句口诀：三和弦是“\textbf{大小小大大小减}”，七和弦是“\textbf{大七、小七、小七、大七、属七、小七、半减七}”。
 
-还有一个细节值得留意：整张表里，\textbf{属七和弦只出现了一次，就在第五级上}。这件事很重要，它解释了为什么 V7 在调里有特殊地位。
+\subsection*{为什么每个大调都一样}
+
+为什么值得背？因为大调音阶内部的全音（W）、半音（H）排列在每个调里都一样：
+\begin{center}
+C \quad W \quad D \quad W \quad E \quad H \quad F \quad W \quad G \quad W \quad A \quad W \quad B \quad H \quad C
+\end{center}
+三和弦的性质完全由它所跨的全音、半音决定。以 ii（D–F–A）为例：D 到 F 之间是 W + H，正好是小三度；F 到 A 是 W + W，是大三度，所以是小三和弦。而 vii（B–D–F）的两个三度都跨过了一个半音（B–C 和 E–F），所以两个都是小三度，成了减三和弦。换一个大调，全音半音的排列不变，结果也不变。
+
+所以，知道了 G 大调的音阶是 G A B C D E F\sh，你马上就能写出它的七个和弦：G、Am、Bm、C、D、Em、F\sh dim。
+
+还有一个细节值得留意：整张表里，\textbf{属七和弦只出现了一次，就在第五级上}；大七和弦出现了两次（I 和 IV），小七和弦出现了三次（ii、iii、vi）。这件事很重要，它解释了为什么 V\up{7} 在调里有特殊地位：只要听到一个属七和弦，你几乎就能猜出它属于哪个调。
 
 \begin{tryit}
 \begin{enumerate}
-  \item 写出 F 大调（一个降号：B\fl）的七个三和弦和七个七和弦。
-  \item 在键盘上从 I 到 vii\dm 依次弹出 C 大调的七个七和弦，边弹边说出性质。
+  \item 写出 F 大调（一个降号：B\fl）的七个三和弦和七个七和弦，并照谱例 1.3 的样子写在五线谱上。
+  \item 在键盘上从 I 到 vii\dm{} 依次弹出 C 大调的七个七和弦，边弹边说出性质。
   \item C 大调里哪两个和弦是大七和弦？它们的根音相距几度？（提示：看表 1.3。）
+  \item 只看谱例 1.3 中的音符位置，不看文字，你能说出每个和弦的根音吗？（提示：“糖葫芦”最下面那颗就是根音。）
 \end{enumerate}
 \end{tryit}
 
@@ -112,27 +196,109 @@ F 大调 & F & Dm & B\fl & C \\
 \end{tabular}
 \end{ex}
 
-读法上，罗马数字的大小写直接告诉你和弦的性质：大写 = 大三和弦，小写 = 小三和弦，小写加 \dm{} = 减三和弦。V7 表示第五级上的属七和弦，ii7 表示第二级上的小七和弦。
+\subsection*{罗马数字的读法}
+
+罗马数字本身就带着和弦性质的信息，读的时候请注意三件事：
+
+\begin{enumerate}
+  \item \textbf{大小写表示三和弦的性质}：大写 = 大三和弦，小写 = 小三和弦，小写加 \dm{} = 减三和弦。所以单看“I–vi–IV–V”，你就知道它是“大–小–大–大”。
+  \item \textbf{右上角的上标数字表示七和弦或转位}：V\up{7} 表示第五级上的属七和弦，ii\up{7} 表示第二级上的小七和弦，I\up{maj7} 表示主和弦加大七度，vii\hd7 表示半减七和弦。上标的写法让它和和弦记号（G7、Dm7）区分开来：一个说“在调里的位置”，一个说“具体弹哪些音”。
+  \item \textbf{升降号写在罗马数字前面}，表示根音被升高或降低了，例如 \fl VII（第 11 章）。
+\end{enumerate}
+
+\begin{ex}{表 1.5\quad 罗马数字的书写方式一览}
+\begin{tabular}{lll}
+\toprule
+写法 & 意思 & C 大调中的例子 \\
+\midrule
+ii & 第二级上的小三和弦 & Dm \\
+II & 第二级上的大三和弦（调外和弦） & D \\
+vii\dm & 第七级上的减三和弦 & Bdim \\
+V\up{7} & 第五级上的属七和弦 & G7 \\
+I\up{maj7} & 第一级上的大七和弦 & Cmaj7 \\
+vii\hd7 & 第七级上的半减七和弦 & Bm7\fl5 \\
+vii\dm7 & 第七级上的减七和弦（小调中常见） & Bdim7 \\
+\bottomrule
+\end{tabular}
+\end{ex}
 
 \section{和弦不等于和声}
 
-现在可以回答开头的问题了。
+现在可以回答开头的问题了。先把两个进行写在谱上，左手弹低音，右手弹三个音：
+
+\begin{score}{谱例 1.5\quad Dm7 在 C 大调中}
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBh{J}{e}{g}{j}{I}
+\KBh{K}{f}{h}{j}{ii\up{7}}\bar
+\KBh{G}{f}{g}{i}{V\up{7}}
+\KBh{J}{e}{g}{j}{I}
+\finalbar
+\endextract
+\end{score}
+
+\begin{score}{谱例 1.6\quad Dm7 在 F 大调中}
+\grandstaff{-1}{\meterfrac44}
+\startextract
+\KBh{I}{f}{i}{k}{IV}
+\KBh{K}{f}{h}{j}{vi\up{7}}\bar
+\KBh{G}{d}{g}{i}{ii}
+\KBh{J}{e}{g}{i}{V\up{7}}\bar
+\KBw{F}{f}{h}{j}{I}
+\finalbar
+\endextract
+\end{score}
 
 \textbf{和弦}是同一时刻一起发响的几个音，是“竖着”的。\textbf{和声}关心的是这些和弦怎样一个接一个地前进，是“横着”的：它们围绕哪个音建立中心，每个音往哪里移动，和旋律怎样配合。
 
-在 C 大调里，Dm7 是 ii7，它的后面通常跟着 G7，因此我们听到“往前走”；在 F 大调里，Dm7 是 vi7，它和主和弦 F 共享三个音（F、A、C），因此听起来像主和弦的一个“影子”，带着歇息感。音没有变，变的是它在调中的位置。
+两个谱例中间那个 Dm7，右手按的是完全相同的 F–A–C，左手都是 D。区别全在它的前后：
 
-所以本书反复要问的不是“这是什么和弦”，而是“\textbf{这个和弦在这里做什么}”。
+\begin{itemize}
+  \item 在 C 大调里，Dm7 是 ii\up{7}。它后面跟着 G7，而 Dm7 的低音 D 到 G 正好是下行五度——第 2 章会讲到，这是最有方向感的根音运动。右手的 F 被保留到 G7 里成为七音，再下行到 E。耳朵感到的是一股持续向前的推力：ii\up{7} 是“出发”，V\up{7} 是“最远处”，I 是“到家”。
+  \item 在 F 大调里，Dm7 是 vi\up{7}。它和主和弦 F（F–A–C）共享三个音，F、A、C 一个不差，只是低音换成了 D。所以它听起来像主和弦的一个“影子”：离家不远，可以喘口气。
+\end{itemize}
+
+音没有变，变的是它在调中的位置，以及它前后的邻居。所以本书反复要问的不是“这是什么和弦”，而是“\textbf{这个和弦在这里做什么}”。
+
+\begin{tryit}
+把谱例 1.5 和 1.6 各弹三遍。第三遍时，在 Dm7 处停下，让同学猜：这是哪一个谱例？然后反过来，由你来猜。你会发现，单独听 Dm7 几乎猜不出来；听它前面的一两个和弦，就很容易了。
+\end{tryit}
 
 \section{选读：为什么有些音放在一起好听}
 
 这一节和声音的物理性质有关，对理工科同学来说会很亲切；跳过它不影响后面的学习。
 
-乐器发出的一个音，其实不是单一的频率。如果基本频率是 $f$，声音里还同时含有 $2f$、$3f$、$4f$……这些较弱的成分，叫做\term{泛音}{overtones}，整个序列叫\term{泛音列}{harmonic series}。
+\subsection*{泛音列}
+
+乐器发出的一个音，其实不是单一的频率。如果基本频率是 $f$，声音里还同时含有 $2f$、$3f$、$4f$……这些较弱的成分，叫做\term{泛音}{overtones}，整个序列叫\term{泛音列}{harmonic series}。把以 C2 为基音的前八个泛音写成音符，就是下面这样（谱下数字是泛音序号，第二行是近似频率，单位 Hz）：
+
+\begin{score}{谱例 1.7\quad 以 C2 为基音的泛音列}
+\def\rnpos{-11}\def\rnbpos{-15}
+\grandstaff{0}{}
+\startextract
+\NOtes\rn{1}\rnb{65}\wh{C}\nextstaff\sk\en
+\NOtes\rn{2}\rnb{131}\wh{J}\nextstaff\sk\en
+\NOtes\rn{3}\rnb{196}\wh{N}\nextstaff\sk\en
+\NOtes\rn{4}\rnb{262}\sk\nextstaff\wh{c}\en
+\NOtes\rn{5}\rnb{327}\sk\nextstaff\wh{e}\en
+\NOtes\rn{6}\rnb{392}\sk\nextstaff\wh{g}\en
+\NOtes\rn{7}\rnb{458}\sk\nextstaff\wh{_i}\en
+\NOtes\rn{8}\rnb{523}\sk\nextstaff\wh{j}\en
+\endextract
+\end{score}
+
+观察这张谱，可以读出几件事：
+\begin{itemize}
+  \item 第 1、2、4、8 号泛音都是 C，彼此相差八度——频率比 2 : 1 正是八度；
+  \item 第 2 号到第 3 号是纯五度（3 : 2），第 3 号到第 4 号是纯四度（4 : 3），第 4 号到第 5 号是大三度（5 : 4）；
+  \item 第 4、5、6 号泛音是 C–E–G，\textbf{一个大三和弦就藏在每一个音的内部}；
+  \item 第 7 号泛音比钢琴上的 B\fl{} 低不少（约低 31 音分），所以谱上只是近似；
+  \item 泛音在低处稀疏（八度、五度），在高处越来越密（三度、二度）。第 4 章排列四声部、第 5 章写低音时，会用到这一点。
+\end{itemize}
 
 两个音的频率之比越接近简单的整数比，它们的泛音重合得就越多，听起来越融合，我们称为\textbf{协和}。
 
-\begin{ex}{表 1.5\quad 几个协和音程的频率比}
+\begin{ex}{表 1.6\quad 几个协和音程的频率比}
 \begin{tabular}{llll}
 \toprule
 音程 & 纯律频率比 & 十二平均律频率比 & 平均律的偏差 \\
@@ -145,6 +311,8 @@ F 大调 & F & Dm & B\fl & C \\
 \end{tabular}
 \end{ex}
 
+\subsection*{十二平均律与音分}
+
 现代键盘使用\term{十二平均律}{12-tone equal temperament}：把八度等分为 12 个半音，每个半音的频率比都相同，即
 \[
   r = \sqrt[12]{2} \approx 1.0595, \qquad f_n = f_0 \cdot 2^{n/12},
@@ -153,7 +321,18 @@ F 大调 & F & Dm & B\fl & C \\
 \[
   \text{音分} = 1200 \log_2 \frac{f_2}{f_1}.
 \]
-一个平均律半音正好是 100 音分。用这个公式可以算出纯五度 3 : 2 约为 702 音分，而平均律五度是 700 音分，两者几乎一样；平均律大三度却比纯律宽了约 14 音分。这就是为什么钢琴上的大三度听起来略带“颤动”。
+一个平均律半音正好是 100 音分。用这个公式可以算出纯五度 3 : 2 约为 702 音分，而平均律五度是 700 音分，两者几乎一样；平均律大三度却比纯律宽了约 14 音分。
+
+\subsection*{算一算：钢琴上的大三度为什么会“颤”}
+
+两个频率很接近的成分同时发响，会互相加强、减弱，产生周期性的音量起伏，叫\textbf{拍音}，起伏的次数等于两个频率之差。我们来算一下中央 C 上的五度和三度：
+
+\begin{itemize}
+  \item \textbf{五度 C4–G4}：C4 $\approx$ 261.63 Hz，它的第 3 号泛音约为 $3 \times 261.63 \approx 784.9$ Hz；平均律 G4 $\approx$ 392.00 Hz，它的第 2 号泛音为 784.0 Hz。两者相差不到 1 Hz，大约一秒才起伏一次，几乎听不出来。
+  \item \textbf{大三度 C4–E4}：C4 的第 5 号泛音约为 $5 \times 261.63 \approx 1308.2$ Hz；平均律 E4 $\approx$ 329.63 Hz，它的第 4 号泛音约为 1318.5 Hz。两者相差约 10 Hz，也就是\textbf{每秒起伏十次左右}。
+\end{itemize}
+
+这就是为什么在钢琴上长时间按住一个大三度，仔细听会觉得它在轻轻“颤动”，而合唱团或弦乐四重奏可以把三度唱（拉）得更纯、更安静。
 
 还有一点有趣：大三和弦的三个音频率比约为 4 : 5 : 6，正好是泛音列中相邻的第 4、5、6 号泛音。这也许解释了大三和弦为什么听起来如此稳定。
 
@@ -176,6 +355,36 @@ F 大调 & F & Dm & B\fl & C \\
 \textbf{总谱的排列习惯}：室内乐和管弦乐总谱从上到下一般是木管、铜管、打击乐、键盘、人声、弦乐；流行乐队谱一般是人声、旋律乐器、吉他、键盘、贝斯、鼓。
 \end{arrange}
 
+下面是一个只有两小节的小总谱，四种角色各由一件乐器承担。请先分别看每一行，再看它们合起来：
+
+\begin{score}{谱例 1.8\quad 四种角色：C–Am 两小节}
+\instrumentnumber{4}
+\setname1{低音}\setname2{节奏}\setname3{和声}\setname4{旋律}
+\setclef1{\bass}\setclef2{\treble}\setclef3{\treble}\setclef4{\treble}
+\generalsignature{0}\generalmeter{\meterfrac44}
+\parindent 2.6em
+\startextract
+\Notes\hl{J}&\qp&\zw{e}\wh{g}&\cs{C}\qu{g}\en
+\Notes\sk&\zq{c}\zq{e}\qu{g}&\sk&\ql{j}\en
+\Notes\hl{G}&\qp&\sk&\ql{l}\en
+\Notes\sk&\zq{c}\zq{e}\qu{g}&\sk&\ql{k}\en\bar
+\Notes\hl{H}&\qp&\zw{e}\wh{h}&\cs{Am}\hl{j}\en
+\Notes\sk&\zq{c}\zq{e}\qu{h}&\sk&\sk\en
+\Notes\hl{E}&\qp&\sk&\hu{h}\en
+\Notes\sk&\zq{c}\zq{e}\qu{h}&\sk&\sk\en
+\finalbar
+\endextract
+\end{score}
+
+\begin{itemize}
+  \item \textbf{旋律}（最上一行）：G–C–E–D–C–A，有起伏、有方向，最容易被记住。第 1 小节的 D 不在 C 和弦里，它只是从 E 走向 C 的“经过”（第 6 章）。
+  \item \textbf{和声填充}（第二行）：只用两个长音 E–G、E–A，像一块铺在下面的地毯。注意它从 C 和弦换到 Am 时只动了一个音（G\ra A），E 一直保持着。
+  \item \textbf{节奏}（第三行）：在第 2、4 拍上打和弦，正好填在低音的空当里，形成“咚—嚓—咚—嚓”的律动。
+  \item \textbf{低音}（最下一行）：只弹根音和五音（C–G、A–E），踩在第 1、3 拍上，给整体打下地基。
+\end{itemize}
+
+四件乐器各做一件事，音区错开、节奏互补，所以虽然同时发响，却一点也不乱。后面每一章的“用到编配上”，其实都是在细化这四种角色中的某一种。
+
 \begin{tryit}[：拆一首歌]
 找一首你熟悉的流行歌，只听前奏和第一段主歌。用一张表记录：旋律是谁？低音是谁？谁在填充和声？节奏主要靠什么？到了副歌，有没有角色发生变化？
 \end{tryit}
@@ -183,16 +392,20 @@ F 大调 & F & Dm & B\fl & C \\
 \begin{pitfall}
 \begin{itemize}
   \item \textbf{只看字母不看调。}看到 Am 就认定它“悲伤”，其实在 C 大调的 I–vi–IV–V 里，它只是一个温和的过渡。
-  \item \textbf{罗马数字大小写写错。}ii 写成 II 是两个不同的和弦：前者是 Dm，后者是 D 大三和弦。
+  \item \textbf{罗马数字大小写写错。}ii 写成 II 是两个不同的和弦：前者是 Dm，后者是 D 大三和弦。vii\dm{} 漏掉 \dm{} 也不行，因为 vii 会被读成小三和弦 Bm。
+  \item \textbf{把级数和和弦记号混写。}“V7”和“G7”说的是同一个和弦，但前者是分析，后者是演奏指令。本书把级数后面的数字写成上标（V\up{7}），就是为了让两者一眼可分。
   \item \textbf{七和弦名称混淆。}C7 不是“C 大七和弦”，而是属七和弦；大七和弦写作 Cmaj7。
+  \item \textbf{拼写图方便。}Cdim7 的七音写成 A 而不是 B\fl\fl，看起来省事，却破坏了三度叠置的结构，以后分析解决方向时会出错。
 \end{itemize}
 \end{pitfall}
 
 \begin{summary}
 \begin{itemize}
   \item 在大调音阶的每一级上叠三度，得到七个调内和弦：三和弦“大小小大大小减”，七和弦“大七、小七、小七、大七、属七、小七、半减七”。
-  \item 罗马数字记录和弦在调中的位置，让我们能跨调比较和弦进行。
+  \item 三音决定和弦明暗；外框五度的大小决定它是稳定（纯五）、紧张（减五）还是悬浮（增五）。
+  \item 罗马数字记录和弦在调中的位置：大写为大三和弦，小写为小三和弦，\dm{} 为减三和弦，右上角上标表示七和弦或转位。
   \item 和弦是竖着的，和声是横着的；和弦的意义由上下文决定。
+  \item 泛音列解释了八度、五度和大三和弦的融合感；平均律大三度比纯律宽约 14 音分，所以会“颤”。
   \item 任何合奏织体都可以拆成旋律、低音、和声填充、节奏四种角色。
 \end{itemize}
 \end{summary}
@@ -211,9 +424,11 @@ F 大调 & F & Dm & B\fl & C \\
 \begin{enumerate}[resume]
   \item Em 在哪三个大调中是调内和弦？分别是第几级？
   \item 为什么说“属七和弦只出现在 V 级”对于判断调性很有用？用一两句话回答。
+  \item 用本章的方法计算：平均律纯四度 C4–F4 中，C4 的第 4 号泛音与 F4 的第 3 号泛音相差多少赫兹？（F4 $\approx$ 349.23 Hz。）
 \end{enumerate}
 
 \textbf{编配}
 \begin{enumerate}[resume]
   \item 选一首歌或一段影视主题，按段落列出四种角色分别由哪些乐器承担，做成一张表。
+  \item 仿照谱例 1.8，为 F–Dm 两小节写一个四种角色的小总谱。
 \end{enumerate}

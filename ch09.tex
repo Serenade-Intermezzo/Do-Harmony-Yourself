@@ -28,46 +28,97 @@
 
 第 7 步最容易被忽略，却最重要：\textbf{分析结论必须经得起耳朵的检验}。
 
+\begin{ex}{表 9.1\quad 分析时常用的判断线索}
+\begin{tabular}{p{6.2cm}p{7cm}}
+\toprule
+你看到（听到）的 & 很可能是 \\
+\midrule
+乐句末尾停在 V 上 & 半终止（第 3 章） \\
+低音在第五级上停住，上方是主和弦的音 & 终止四六和弦，功能属于 V（第 5 章） \\
+低音级进，中间夹着一个转位和弦 & 经过和弦（第 5 章） \\
+强拍上的不协和音随后级进下行 & 倚音或挂留音（第 6 章） \\
+调外的升号，往上半音是某个调内和弦的根音 & 副属和弦（第 10 章） \\
+大调中出现 \fl 3、\fl 6、\fl 7 级音 & 从同主音小调借来的和弦（第 11 章） \\
+新的调外音持续出现，并有完整的终止 & 转调（第 12 章） \\
+\bottomrule
+\end{tabular}
+\end{ex}
+
 \section{示范分析}
 
-下面是一段原创的练习进行，每小节两个和弦。请先自己弹一遍，再看分析。
+下面是一段原创的练习进行，每小节两个和弦，写成左手低音、右手三音的键盘谱。请先自己弹一遍，再看分析。
 
-\begin{ex}{例 9.1\quad 一段 8 小节进行（C 大调）}
+\begin{score}{谱例 9.1\quad 一段 8 小节进行（C 大调）}
+\let\colsp\NOtes
+\grandstaff{0}{\meterfrac44}
+\startextract
+\KBh{J}{e}{g}{j}{I}
+\KBh{H}{e}{h}{j}{vi}\bar
+\KBh{F}{d}{h}{j}{ii\fig{6}{5}}
+\KBh{G}{d}{f}{i}{V\up{7}}\bar
+\KBh{J}{e}{g}{j}{I}
+\KBh{I}{d}{g}{i}{V\up{6}}\bar
+\KBh{H}{e}{h}{j}{vi}
+\KBh{G}{e}{g}{j}{I\fig{6}{4}}
+\sysbreak
+\KBh{F}{f}{h}{j}{IV}
+\KBh{F}{d}{g}{i}{V\fig{4}{2}}\bar
+\KBh{E}{e}{g}{j}{I\up{6}}
+\KBh{H}{e}{g}{j}{vi\up{7}}\bar
+\KBh{K}{f}{h}{j}{ii\up{7}}
+\KBh{G}{f}{g}{j}{V\up{7sus4}}\bar
+\KBh{G}{f}{g}{i}{V\up{7}}
+\KBh{J}{e}{g}{j}{I}
+\finalbar
+\endextract
+\end{score}
+
+\begin{ex}{表 9.2\quad 谱例 9.1 的和弦与级数}
 \begin{tabular}{ccc}
 \toprule
 小节 & 和弦 & 级数 \\
 \midrule
 1 & C – Am & I – vi \\
-2 & Dm7/F – G7 & ii\fig{6}{5} – V7 \\
-3 & C – Em/B & I – iii\up{6} \\
+2 & Dm7/F – G7 & ii\fig{6}{5} – V\up{7} \\
+3 & C – G/B & I – V\up{6} \\
 4 & Am – C/G & vi – I\fig{6}{4} \\
-5 & F – G/F & IV – V\fig{4}{2} \\
-6 & C/E – Am7 & I\up{6} – vi7 \\
-7 & Dm7 – G7sus4 & ii7 – V7sus4 \\
-8 & G7 – C & V7 – I \\
+5 & F – G7/F & IV – V\fig{4}{2} \\
+6 & C/E – Am7 & I\up{6} – vi\up{7} \\
+7 & Dm7 – G7sus4 & ii\up{7} – V\up{7sus4} \\
+8 & G7 – C & V\up{7} – I \\
 \bottomrule
 \end{tabular}
 \end{ex}
 
 \textbf{第 1 步，主音}：开头和结尾都是 C，第 2–3 小节和第 8 小节都有 G7\ra C，主音是 C，大调。
 
-\textbf{第 4 步，功能与终止}：第 1–2 小节是 T–T–PD–D，G7 在第 3 小节强拍解决到 C，构成第一个乐句的正格终止。第 7–8 小节 ii7–V7–I，以 PAC 结束全段。
+\textbf{第 2 步，和弦与低音}：一共有六个转位和弦（Dm7/F、G/B、C/G、G7/F、C/E，以及第 4 小节的 C/G）。转位这么多，说明作者很在意低音线——这是第 6 步要重点看的地方。
+
+\textbf{第 4 步，功能与终止}：第 1–2 小节是 T–T–PD–D，G7 在第 3 小节强拍解决到 C，这是全段的第一个“小目的地”；不过它落在乐句中间，旋律和低音都没有停下来，所以只能算一次普通的 V\up{7}–I 连接，而不是终止（第 3 章）。第 4 小节停在 C/G 上，听起来悬而未决；真正的终止在第 7–8 小节：ii\up{7}–V\up{7}–I，以 PAC 结束全段。
 
 \textbf{第 6 步，低音线}：把低音单独抄出来——
 \begin{center}
 C–A–F–G \quad| \quad C–B–A–G \quad| \quad F–F–E–A \quad| \quad D–G–G–C
 \end{center}
-第 3–4 小节的低音 C–B–A–G 级进下行，再接到第 5 小节的 F。Em/B 和 C/G 都是为这条低音服务的经过和弦，C/G 是\textbf{经过四六和弦}（低音 A–G–F），而不是终止四六。
+第 3–4 小节的低音 C–B–A–G 级进下行，再接到第 5 小节的 F，形成一条从 C 到 F 的五音下行音阶。G/B 和 C/G 都是为这条低音服务的经过和弦：G/B 让低音从 C 级进到 A，C/G 让低音从 A 级进到 F。C/G 的低音虽然是 G，但它前后是 A 和 F，并不停在 G 上等待 V，所以它是\textbf{经过性的四六和弦}，而不是终止四六。
 
-\textbf{其他细节}：第 5–6 小节 G/F 的低音 F 是 V7 的七音，按规则下行到 E，形成 V\fig{4}{2}\ra I\up{6}；第 7 小节 G7sus4 中的 C 是挂留音，在第 8 小节解决到 B。
+\textbf{其他细节}：第 5–6 小节 G7/F 的低音 F 是 V\up{7} 的七音，按规则下行到 E，形成 V\fig{4}{2}\ra I\up{6}；第 7 小节 G7sus4 中的 C 是挂留音，在第 8 小节解决到 B。再看右手：第 7 小节的 C 在 Dm7 里是七音，保留到 G7sus4 里成为挂留的四音，再到 G7 里下行解决为三音 B——\textbf{同一个音连续扮演了三个角色}，这是一处很精致的设计。
 
 你看，一段看似普通的进行，用上转位、四六和弦、挂留和七音解决之后，就有了清晰的低音线和细腻的声部运动。
+
+\subsection*{把分析写成文字}
+
+期中项目要求你写一段编配说明。分析文字不必长，但要\textbf{具体到小节和声部}。以谱例 9.1 为例，一段合格的分析可以这样写：
+
+\begin{note}[分析示范]
+本段为 C 大调 8 小节，由两个 4 小节乐句组成。第一句（第 1–4 小节）从 I 出发，经 ii\fig{6}{5}–V\up{7} 在第 3 小节回到 I，随后低音 C–B–A–G 级进下行，停在经过性的 I\fig{6}{4} 上，留下开放的结尾。第二句延续这条下行低音到 F（IV），再以 V\fig{4}{2}–I\up{6} 让七音 F 下行解决到 E；第 7–8 小节用 ii\up{7}–V\up{7sus4}–V\up{7}–I 完成 PAC，其中右手的 C 先后作为七音、挂留音和解决前的预备，最后落到 B。全段的连贯感主要来自低音线的级进设计。
+\end{note}
 
 \section{期中改编项目}
 
 \subsection*{你要交什么}
 
-\begin{ex}{表 9.1\quad 期中项目的组成}
+\begin{ex}{表 9.3\quad 期中项目的组成}
 \begin{tabular}{lp{6.5cm}l}
 \toprule
 部分 & 内容 & 篇幅 \\
@@ -121,7 +172,8 @@ lead sheet & 原曲或节选的旋律、和弦记号、罗马数字、段落标�
 
 \textbf{提高}
 \begin{enumerate}[resume]
-  \item 在例 9.1 中，如果把第 4 小节的 C/G 换成 C（原位），低音线会怎样变化？你更喜欢哪一种？
+  \item 在谱例 9.1 中，如果把第 4 小节的 C/G 换成 C（原位），低音线会怎样变化？你更喜欢哪一种？
+  \item 把谱例 9.1 第 3 小节的 G/B 换成 Em/B，级数应该怎样标？（提示：B 是 Em 的五音。）听感有什么不同？
 \end{enumerate}
 
 \textbf{编配}
