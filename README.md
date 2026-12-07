@@ -82,8 +82,11 @@
 ```bash
 git clone https://github.com/Serenade-Intermezzo/Do-Harmony-Yourself.git
 cd Do-Harmony-Yourself
-xelatex main.tex && xelatex main.tex
+./build.sh          # 推荐：自动检查宏包、编译两遍，生成 Do-Harmony-Yourself.pdf
+# 或手动：xelatex main.tex && xelatex main.tex
 ```
+
+`build.sh` 把中间文件放在 `build/` 目录中，编译结束后报告页数、缺字、行溢出和未定义引用；`./build.sh -c` 先清空 `build/` 再编译，`./build.sh -o 文件名.pdf` 指定输出文件名，`./build.sh -h` 查看帮助。
 
 > **提示**：需要完整版 TeX Live、MacTeX 或 MiKTeX（需包含 `ctex`、`tcolorbox`、`booktabs`、`hyperref`、`musixtex` 等宏包；Debian/Ubuntu 上精简安装时请加装 `texlive-music`）。书中的五线谱谱例由 **MusiXTeX** 排版，采用单行谱例（`\startextract`），**单遍 XeLaTeX 即可正确排出，无需运行 `musixflx`**，Overleaf 上同样可以直接编译。字体由 `ctex` 根据操作系统自动匹配；若需手动指定，可在 `main.tex` 的 `\documentclass` 选项中加入 `fontset=windows`、`fontset=mac` 或 `fontset=fandol`。
 

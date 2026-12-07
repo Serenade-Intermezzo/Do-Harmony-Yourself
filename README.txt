@@ -2,7 +2,8 @@ Do Harmony Yourself —— 和声与编配：从功能和声到小型合奏改�
 
 编译方法
 1. 使用 XeLaTeX 编译 main.tex，连续编译两次（第二次生成目录）。
-   命令行：xelatex main.tex && xelatex main.tex
+   命令行：./build.sh（推荐，输出 Do-Harmony-Yourself.pdf，中间文件放在 build/）
+           或 xelatex main.tex && xelatex main.tex
    Overleaf：上传全部文件，在 Menu 中把 Compiler 设为 XeLaTeX。
 2. 需要 ctex 宏包（TeX Live 完整版、MacTeX、Overleaf 均已自带）。
 3. 字体由 ctex 按操作系统自动选择；如需指定，可在 documentclass 选项中加入 fontset=windows / mac / fandol。
